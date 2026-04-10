@@ -1,0 +1,5 @@
+/mnt/c/Users/moael/Programming/battle_Arena/build/CMakeFiles/battle_arena.dir
+/mnt/c/Users/moael/Programming/battle_Arena/build/CMakeFiles/edit_cache.dir
+/mnt/c/Users/moael/Programming/battle_Arena/build/CMakeFiles/rebuild_cache.dir
+/mnt/c/Users/moael/Programming/battle_Arena/build/CMakeFiles/battle_arena_autogen_timestamp_deps.dir
+/mnt/c/Users/moael/Programming/battle_Arena/build/CMakeFiles/battle_arena_autogen.dir
