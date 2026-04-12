@@ -5,7 +5,11 @@
 #include <QTimer>
 #include <QWidget>
 #include <QVector>
+#include <QMap>
+#include <QSet>
+#include <QPixmap>
 #include "ui_BattleWidget.h"
+#include "Enums.h"
 
 class Enemy;
 class GameManager;
@@ -143,6 +147,24 @@ private:
 
     // ── status text ──────────────────────────────────────────────────
     QString statusMessage_;
+
+    // ── Sprite Animation System ────────────────────────────────────
+    QMap<AnimationState, QVector<QPixmap>> playerSpriteFrames;
+    QMap<AnimationState, QVector<QPixmap>> enemySpriteFrames;
+    QMap<AnimationState, int> animationSpeeds;
+    QSet<AnimationState> loopingAnimations;
+    AnimationState playerAnimState;
+    AnimationState enemyAnimState;
+    int playerFrameIndex;
+    int enemyFrameIndex;
+    QTimer animTimer;
+    bool spriteLoaded;
+    void loadSpriteAssets();
+    void loadEnemySprites();
+    void updateSpriteAnimation();
+    void drawSpriteFighter(QPainter& painter, const QRectF& bodyRect,
+                           AnimationState state, int frameIndex,
+                           bool facingRight, bool isPlayer);
 };
 
 #endif // BATTLEWIDGET_H

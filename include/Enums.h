@@ -19,4 +19,17 @@ enum class GameState {
     VICTORY
 };
 
+enum class AnimationState {
+    IDLE,
+    RUN,
+    ATTACK1,
+    ATTACK2,
+    ATTACK3,
+    STRONG_ATTACK,
+    DASH,
+    JUMP,
+    HURT,
+    DEATH
+};
+
 #endif // ENUMS_H

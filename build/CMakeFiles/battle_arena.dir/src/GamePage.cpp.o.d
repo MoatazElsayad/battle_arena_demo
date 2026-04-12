@@ -366,4 +366,11 @@ CMakeFiles/battle_arena.dir/src/GamePage.cpp.o: \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qbasictimer.h \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/QVector \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qvector.h \
- /mnt/c/Users/moael/Programming/Battle_Arena/build/battle_arena_autogen/include/ui_BattleWidget.h
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/QMap \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/qmap.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/QSet \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/qset.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtGui/QPixmap \
+ /usr/include/x86_64-linux-gnu/qt6/QtGui/qpixmap.h \
+ /mnt/c/Users/moael/Programming/Battle_Arena/build/battle_arena_autogen/include/ui_BattleWidget.h \
+ /mnt/c/Users/moael/Programming/Battle_Arena/include/Enums.h

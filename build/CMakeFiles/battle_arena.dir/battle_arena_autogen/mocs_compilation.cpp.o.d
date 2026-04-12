@@ -347,6 +347,12 @@ CMakeFiles/battle_arena.dir/battle_arena_autogen/mocs_compilation.cpp.o: \
  /usr/include/x86_64-linux-gnu/qt6/QtGui/qbitmap.h \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/QVector \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qvector.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/QMap \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/qmap.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/QSet \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/qset.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtGui/QPixmap \
+ /usr/include/x86_64-linux-gnu/qt6/QtGui/qpixmap.h \
  /mnt/c/Users/moael/Programming/Battle_Arena/build/battle_arena_autogen/include/ui_BattleWidget.h \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/QVariant \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qvariant.h \
@@ -362,6 +368,7 @@ CMakeFiles/battle_arena.dir/battle_arena_autogen/mocs_compilation.cpp.o: \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qlocale.h \
  /usr/include/x86_64-linux-gnu/qt6/QtGui/qguiapplication_platform.h \
  /usr/include/x86_64-linux-gnu/qt6/QtWidgets/QWidget \
+ /mnt/c/Users/moael/Programming/Battle_Arena/build/battle_arena_autogen/6YEA5652QU/../../../include/Enums.h \
  /mnt/c/Users/moael/Programming/Battle_Arena/build/battle_arena_autogen/6YEA5652QU/moc_GameOverPage.cpp \
  /mnt/c/Users/moael/Programming/Battle_Arena/build/battle_arena_autogen/6YEA5652QU/../../../include/GameOverPage.h \
  /mnt/c/Users/moael/Programming/Battle_Arena/build/battle_arena_autogen/include/ui_GameOverPage.h \

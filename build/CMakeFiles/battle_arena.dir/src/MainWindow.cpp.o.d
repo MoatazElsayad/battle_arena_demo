@@ -373,8 +373,15 @@ CMakeFiles/battle_arena.dir/src/MainWindow.cpp.o: \
  /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qwidget.h \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/QVector \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qvector.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/QMap \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/qmap.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/QSet \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/qset.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtGui/QPixmap \
+ /usr/include/x86_64-linux-gnu/qt6/QtGui/qpixmap.h \
  /mnt/c/Users/moael/Programming/Battle_Arena/build/battle_arena_autogen/include/ui_BattleWidget.h \
  /usr/include/x86_64-linux-gnu/qt6/QtWidgets/QWidget \
+ /mnt/c/Users/moael/Programming/Battle_Arena/include/Enums.h \
  /mnt/c/Users/moael/Programming/Battle_Arena/include/WelcomePage.h \
  /usr/include/x86_64-linux-gnu/qt6/QtGui/QPaintEvent \
  /usr/include/x86_64-linux-gnu/qt6/QtGui/qevent.h \
@@ -467,7 +474,6 @@ CMakeFiles/battle_arena.dir/src/MainWindow.cpp.o: \
  /mnt/c/Users/moael/Programming/Battle_Arena/include/GameManager.h \
  /mnt/c/Users/moael/Programming/Battle_Arena/include/Enemy.h \
  /mnt/c/Users/moael/Programming/Battle_Arena/include/Character.h \
- /mnt/c/Users/moael/Programming/Battle_Arena/include/Enums.h \
  /mnt/c/Users/moael/Programming/Battle_Arena/include/Player.h \
  /mnt/c/Users/moael/Programming/Battle_Arena/include/DatabaseManager.h \
  /mnt/c/Users/moael/Programming/Battle_Arena/include/Player.h \

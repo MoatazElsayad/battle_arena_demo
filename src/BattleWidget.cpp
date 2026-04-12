@@ -6,6 +6,9 @@
 #include <QPainter>
 #include <QPainterPath>
 #include <QtMath>
+#include <QDebug>
+#include <QDir>
+#include <QCoreApplication>
 #include <cstdlib>
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -28,6 +31,9 @@ constexpr double kHpLerpSpeed          = 4.5;   // ratio/second
 constexpr double kBobbingAmplitude     = 4.0;   // pixels
 constexpr double kBobbingFrequency     = 2.2;   // Hz
 constexpr double kDustInterval         = 0.08;  // seconds between dust spawns
+
+constexpr int kSpriteWidth = 48;
+constexpr int kSpriteHeight = 64;
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -55,16 +61,187 @@ BattleWidget::BattleWidget(QWidget *parent)
       enemyHpDisplay_(1.0),
       timeAccum_(0.0),
       comboCount_(0),
-      comboDisplayTime_(0.0) {
+      comboDisplayTime_(0.0),
+      playerAnimState(AnimationState::IDLE),
+      enemyAnimState(AnimationState::IDLE),
+      playerFrameIndex(0),
+      enemyFrameIndex(0),
+      spriteLoaded(false) {
     ui->setupUi(this);
     setFocusPolicy(Qt::StrongFocus);
 
     frameTimer_.setInterval(16);
     connect(&frameTimer_, &QTimer::timeout, this, &BattleWidget::advanceFrame);
+
+    animTimer.setInterval(100);
+    connect(&animTimer, &QTimer::timeout, this, &BattleWidget::updateSpriteAnimation);
+
+    loadSpriteAssets();
 }
 
 BattleWidget::~BattleWidget() {
     delete ui;
+}
+
+void BattleWidget::loadSpriteAssets() {
+    // Get directories
+    QString curDir = QDir::toNativeSeparators(QDir::currentPath());
+    QString buildParent = curDir.left(curDir.lastIndexOf("/build"));
+    if (buildParent.isEmpty()) buildParent = curDir;
+    
+    qDebug() << "=== PLAYER SPRITE LOADING ===";
+    qDebug() << "Current dir:" << curDir;
+    
+    // Player sprites (Kobold)
+    QStringList playerPaths = {
+        curDir + "/assets/kobold/FREE_Kobold Warrior 2D Pixel Art/Sprites/with_outline",
+        buildParent + "/assets/kobold/FREE_Kobold Warrior 2D Pixel Art/Sprites/with_outline"
+    };
+    
+    QString playerBase;
+    for (const QString& p : playerPaths) {
+        QFileInfo check(p);
+        if (check.exists() && check.isDir()) {
+            playerBase = p + "/";
+            qDebug() << "Player path:" << playerBase;
+            break;
+        }
+    }
+    
+    // Load player animations
+    auto loadPlayerAnim = [&](AnimationState state, const QString& filename, int frameCount, bool loops, int speed) {
+        if (playerBase.isEmpty()) return;
+        QPixmap sheet(playerBase + filename);
+        if (sheet.isNull()) { qWarning() << "Player: failed " << filename; return; }
+        
+        int w = sheet.width() / frameCount;
+        QVector<QPixmap> frames;
+        for (int i = 0; i < frameCount; ++i) {
+            frames.append(sheet.copy(i * w, 0, w, sheet.height()));
+        }
+        playerSpriteFrames[state] = frames;
+        animationSpeeds[state] = speed;
+        if (loops) loopingAnimations.insert(state);
+        qDebug() << "Player loaded:" << filename << "frames:" << frameCount;
+    };
+
+    loadPlayerAnim(AnimationState::IDLE, "IDLE.png", 6, true, 150);
+    loadPlayerAnim(AnimationState::RUN, "RUN.png", 8, true, 100);
+    loadPlayerAnim(AnimationState::ATTACK1, "ATTACK 1.png", 6, false, 80);
+    
+    // Load enemy sprites (Flying Demon)
+    loadEnemySprites();
+    
+    spriteLoaded = !playerSpriteFrames.isEmpty();
+    if (spriteLoaded) {
+        animTimer.start(100);
+    }
+}
+
+void BattleWidget::loadEnemySprites() {
+    QString curDir = QDir::toNativeSeparators(QDir::currentPath());
+    QString buildParent = curDir.left(curDir.lastIndexOf("/build"));
+    if (buildParent.isEmpty()) buildParent = curDir;
+    
+    qDebug() << "=== ENEMY SPRITE LOADING ===";
+    
+    // Enemy sprites (Flying Demon)
+    QStringList enemyPaths = {
+        curDir + "/assets/Flying Demon 2D Pixel Art/Sprites/with_outline",
+        buildParent + "/assets/Flying Demon 2D Pixel Art/Sprites/with_outline"
+    };
+    
+    QString enemyBase;
+    for (const QString& p : enemyPaths) {
+        QFileInfo check(p);
+        if (check.exists() && check.isDir()) {
+            enemyBase = p + "/";
+            qDebug() << "Enemy path:" << enemyBase;
+            break;
+        }
+    }
+    
+    // Load enemy animations (Flying Demon has: IDLE, FLYING, ATTACK, HURT, DEATH)
+    auto loadEnemyAnim = [&](AnimationState state, const QString& filename, int frameCount, bool loops, int speed) {
+        if (enemyBase.isEmpty()) return;
+        QPixmap sheet(enemyBase + filename);
+        if (sheet.isNull()) { qWarning() << "Enemy: failed " << filename; return; }
+        
+        int w = sheet.width() / frameCount;
+        QVector<QPixmap> frames;
+        for (int i = 0; i < frameCount; ++i) {
+            frames.append(sheet.copy(i * w, 0, w, sheet.height()));
+        }
+        enemySpriteFrames[state] = frames;
+        if (loops) loopingAnimations.insert(state);
+        qDebug() << "Enemy loaded:" << filename << "frames:" << frameCount;
+    };
+
+    loadEnemyAnim(AnimationState::IDLE, "IDLE.png", 5, true, 150);
+    loadEnemyAnim(AnimationState::RUN, "FLYING.png", 6, true, 100);  // FLYING for movement
+    loadEnemyAnim(AnimationState::ATTACK1, "ATTACK.png", 6, false, 80);
+    loadEnemyAnim(AnimationState::HURT, "HURT.png", 4, false, 100);
+    loadEnemyAnim(AnimationState::DEATH, "DEATH.png", 6, false, 120);
+}
+
+void BattleWidget::updateSpriteAnimation() {
+    auto advanceFrame = [&](AnimationState& state, int& frameIndex, const QMap<AnimationState, QVector<QPixmap>>& frames) {
+        auto it = frames.find(state);
+        if (it == frames.end()) return;
+        int frameCount = it.value().size();
+        if (frameCount == 0) return;
+        
+        frameIndex++;
+        if (frameIndex >= frameCount) {
+            if (loopingAnimations.contains(state)) {
+                frameIndex = 0;
+            } else {
+                frameIndex = frameCount - 1;
+                if (state != AnimationState::DEATH) {
+                    state = AnimationState::IDLE;
+                    frameIndex = 0;
+                }
+            }
+        }
+    };
+    
+    advanceFrame(playerAnimState, playerFrameIndex, playerSpriteFrames);
+    advanceFrame(enemyAnimState, enemyFrameIndex, enemySpriteFrames);
+}
+
+void BattleWidget::drawSpriteFighter(QPainter& painter, const QRectF& bodyRect,
+                                   AnimationState state, int frameIndex,
+                                   bool facingRight, bool isPlayer) {
+    // Choose sprite frames based on player vs enemy
+    const QMap<AnimationState, QVector<QPixmap>>& frames = isPlayer ? playerSpriteFrames : enemySpriteFrames;
+    
+    auto it = frames.find(state);
+    if (it == frames.end() || it.value().isEmpty()) {
+        // Fallback to drawn box
+        if (isPlayer) {
+            drawFighter(painter, bodyRect, QColor("#2563eb"), facingRight, false, 0);
+        } else {
+            drawFighter(painter, bodyRect, QColor("#dc2626"), facingRight, false, 0);
+        }
+        return;
+    }
+    
+    if (frameIndex >= it.value().size()) return;
+    QPixmap frame = it.value()[frameIndex];
+    
+    painter.save();
+    painter.translate(bodyRect.center().x(), bodyRect.center().y());
+    if (!facingRight) {
+        painter.scale(-1.0, 1.0);
+    }
+    painter.translate(-bodyRect.center().x(), -bodyRect.center().y());
+    
+    // Scale sprite if needed (Flying Demon may be different size)
+    QSize frameSize = frame.size();
+    QRectF drawRect(bodyRect.x(), bodyRect.y() + kSpriteHeight - kFighterHeight, kSpriteWidth, kSpriteHeight);
+    painter.drawPixmap(static_cast<int>(drawRect.x()), static_cast<int>(drawRect.y()), frame);
+    
+    painter.restore();
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -108,9 +285,27 @@ void BattleWidget::keyPressEvent(QKeyEvent *event) {
     if (event->isAutoRepeat()) { event->ignore(); return; }
 
     switch (event->key()) {
-        case Qt::Key_A: case Qt::Key_Left:  movingLeft_   = true;  break;
-        case Qt::Key_D: case Qt::Key_Right: movingRight_  = true;  break;
-        case Qt::Key_Space: case Qt::Key_J: attackPressed_ = true; break;
+        case Qt::Key_A: case Qt::Key_Left:  
+            movingLeft_   = true;  
+            if (spriteLoaded && playerAnimState != AnimationState::ATTACK1) {
+                playerAnimState = AnimationState::RUN;
+                playerFrameIndex = 0;
+            }
+            break;
+        case Qt::Key_D: case Qt::Key_Right: 
+            movingRight_  = true;  
+            if (spriteLoaded && playerAnimState != AnimationState::ATTACK1) {
+                playerAnimState = AnimationState::RUN;
+                playerFrameIndex = 0;
+            }
+            break;
+        case Qt::Key_Space: case Qt::Key_J: 
+            attackPressed_ = true; 
+            if (spriteLoaded && playerAnimState != AnimationState::ATTACK1) {
+                playerAnimState = AnimationState::ATTACK1;
+                playerFrameIndex = 0;
+            }
+            break;
         case Qt::Key_H: case Qt::Key_K:     healPressed_   = true; break;
         case Qt::Key_Escape:
             emit pauseRequested();
@@ -124,8 +319,18 @@ void BattleWidget::keyReleaseEvent(QKeyEvent *event) {
     if (event->isAutoRepeat()) { event->ignore(); return; }
 
     switch (event->key()) {
-        case Qt::Key_A: case Qt::Key_Left:  movingLeft_   = false; break;
-        case Qt::Key_D: case Qt::Key_Right: movingRight_  = false; break;
+        case Qt::Key_A: case Qt::Key_Left:  movingLeft_   = false; 
+            if (spriteLoaded && !movingRight_ && playerAnimState == AnimationState::RUN) {
+                playerAnimState = AnimationState::IDLE;
+                playerFrameIndex = 0;
+            }
+            break;
+        case Qt::Key_D: case Qt::Key_Right: movingRight_  = false; 
+            if (spriteLoaded && !movingLeft_ && playerAnimState == AnimationState::RUN) {
+                playerAnimState = AnimationState::IDLE;
+                playerFrameIndex = 0;
+            }
+            break;
         case Qt::Key_Space: case Qt::Key_J: attackPressed_ = false; break;
         case Qt::Key_H: case Qt::Key_K:     healPressed_   = false; break;
         default: break;
@@ -212,6 +417,13 @@ void BattleWidget::resetArenaState() {
     comboCount_           = 0;
     comboDisplayTime_     = 0.0;
 
+    if (spriteLoaded) {
+        playerAnimState = AnimationState::IDLE;
+        enemyAnimState = AnimationState::IDLE;
+        playerFrameIndex = 0;
+        enemyFrameIndex = 0;
+    }
+
     damageNumbers_.clear();
     dustParticles_.clear();
     hitSparks_.clear();
@@ -244,9 +456,20 @@ void BattleWidget::updateEnemyAI(double dt) {
         || !gameManager_->getCurrentEnemy()->isAlive()) return;
 
     const double dist = enemyX_ - playerX_;
-    if      (dist > 130.0) { enemyVelocity_ = -kEnemySpeed;        enemyX_ += enemyVelocity_ * dt; }
+    if      (dist > 130.0) { enemyVelocity_ = -kEnemySpeed; enemyX_ += enemyVelocity_ * dt; }
     else if (dist <  80.0) { enemyVelocity_ =  kEnemySpeed * 0.65; enemyX_ += enemyVelocity_ * dt; }
     else                   { enemyVelocity_ = 0.0; }
+
+    // Enemy animation state
+    if (spriteLoaded && enemyAnimState != AnimationState::ATTACK1 && enemyAnimState != AnimationState::HURT && enemyAnimState != AnimationState::DEATH) {
+        if (enemyVelocity_ != 0.0) {
+            enemyAnimState = AnimationState::RUN;  // FLYING animation for enemy
+            enemyFrameIndex = 0;
+        } else if (enemyAnimState == AnimationState::RUN) {
+            enemyAnimState = AnimationState::IDLE;
+            enemyFrameIndex = 0;
+        }
+    }
 
     enemyX_ = qBound(playerX_ + 90.0, enemyX_, kArenaRight);
 }
@@ -268,6 +491,18 @@ void BattleWidget::tryPlayerAttack() {
 
         playerAttackCooldown_ = kPlayerAttackCooldown;
         playerAttackFlash_    = kFlashDuration;
+
+        // Trigger enemy hurt animation if hit and alive
+        if (dmg > 0 && spriteLoaded && enemy->isAlive()) {
+            enemyAnimState = AnimationState::HURT;
+            enemyFrameIndex = 0;
+        }
+        
+        // Trigger enemy death animation
+        if (!enemy->isAlive() && spriteLoaded) {
+            enemyAnimState = AnimationState::DEATH;
+            enemyFrameIndex = 0;
+        }
 
         // Combo
         ++comboCount_;
@@ -291,6 +526,13 @@ void BattleWidget::tryEnemyAttack() {
     if (!enemy || !player || !enemy->isAlive()) return;
 
     if (enemyX_ - playerX_ <= kAttackRange + 10.0) {
+        // Trigger enemy attack animation
+        if (spriteLoaded && enemyAnimState != AnimationState::ATTACK1 && 
+            enemyAnimState != AnimationState::HURT && enemyAnimState != AnimationState::DEATH) {
+            enemyAnimState = AnimationState::ATTACK1;
+            enemyFrameIndex = 0;
+        }
+        
         int hpBefore = player->getHealth();
         enemy->attack(*player);
         int dmg = hpBefore - player->getHealth();
@@ -505,8 +747,16 @@ void BattleWidget::drawArena(QPainter& painter) {
     QRectF eRect = enemyRect();
     eRect.translate(0.0, enemyBob);
 
-    drawFighter(painter, pRect, QColor("#2563eb"), true,  playerAttackFlash_ > 0.0, playerBob);
-    drawFighter(painter, eRect, QColor("#dc2626"), false, enemyAttackFlash_  > 0.0, enemyBob);
+    // Use sprite animations if loaded, otherwise fallback to drawn fighter
+    if (spriteLoaded) {
+        qDebug() << "Using sprite render - player state:" << static_cast<int>(playerAnimState) << "frame:" << playerFrameIndex;
+        drawSpriteFighter(painter, pRect, playerAnimState, playerFrameIndex, true, true);
+        drawSpriteFighter(painter, eRect, enemyAnimState, enemyFrameIndex, false, false);
+    } else {
+        qDebug() << "Using fallback box render";
+        drawFighter(painter, pRect, QColor("#2563eb"), true,  playerAttackFlash_ > 0.0, playerBob);
+        drawFighter(painter, eRect, QColor("#dc2626"), false, enemyAttackFlash_  > 0.0, enemyBob);
+    }
 
     // Attack slash lines
     if (playerAttackFlash_ > 0.0) {
