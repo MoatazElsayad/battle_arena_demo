@@ -7,6 +7,7 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_AUTOMOC ON)
 set(CMAKE_AUTOUIC ON)
 set(CMAKE_AUTORCC ON)
+set(CMAKE_AUTOUIC_SEARCH_PATHS ${CMAKE_SOURCE_DIR}/ui)
 
 find_package(Qt6 REQUIRED COMPONENTS Widgets Multimedia)
 
@@ -32,6 +33,19 @@ set(SOURCES
     include/Enums.h
     include/InputHandler.h
     include/DatabaseManager.h
+    ui/BattleWidget.ui
+    ui/MainWindow.ui
+    ui/WelcomePage.ui
+    ui/LoginPage.ui
+    ui/SetupPage.ui
+    ui/ProfilePage.ui
+    ui/SettingsPage.ui
+    ui/LeaderboardPage.ui
+    ui/StatisticsPage.ui
+    ui/MainMenuPage.ui
+    ui/GamePage.ui
+    ui/GameOverPage.ui
+    ui/PausePage.ui
     src/Character.cpp
     src/Player.cpp
     src/Enemy.cpp
@@ -56,6 +70,6 @@ set(SOURCES
 )
 
 add_executable(battle_arena ${SOURCES})
-target_include_directories(battle_arena PRIVATE include)
+target_include_directories(battle_arena PRIVATE include ui)
 target_link_libraries(battle_arena PRIVATE Qt6::Widgets Qt6::Multimedia)
 set_target_properties(battle_arena PROPERTIES WIN32_EXECUTABLE TRUE)

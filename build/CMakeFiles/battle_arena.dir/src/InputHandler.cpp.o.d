@@ -1,7 +1,7 @@
 CMakeFiles/battle_arena.dir/src/InputHandler.cpp.o: \
- /mnt/c/Users/moael/Programming/battle_Arena/src/InputHandler.cpp \
+ /mnt/c/Users/moael/Programming/Battle_Arena/src/InputHandler.cpp \
  /usr/include/stdc-predef.h \
- /mnt/c/Users/moael/Programming/battle_Arena/include/InputHandler.h \
+ /mnt/c/Users/moael/Programming/Battle_Arena/include/InputHandler.h \
  /usr/include/c++/13/climits \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \

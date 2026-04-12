@@ -2,28 +2,26 @@
 #define GAMEPAGE_H
 
 #include <QWidget>
-#include <QLabel>
-#include <QVBoxLayout>
-#include <QHBoxLayout>
+#include "ui_GamePage.h"
 
 class BattleWidget;
 
 class GamePage : public QWidget {
     Q_OBJECT
 
-private:
-    QLabel* battleTitleLabel_;
-    BattleWidget* battleWidget_;
-
 public:
     GamePage(QWidget* parent = nullptr);
+    ~GamePage();
 
-    BattleWidget* getBattleWidget() const { return battleWidget_; }
+    BattleWidget* getBattleWidget() const { return ui->battleWidget; }
     void setTitle(const QString& title);
 
 public slots:
     void startBattle();
     void stopBattle();
+
+private:
+    Ui::GamePage* ui;
 };
 
 #endif // GAMEPAGE_H

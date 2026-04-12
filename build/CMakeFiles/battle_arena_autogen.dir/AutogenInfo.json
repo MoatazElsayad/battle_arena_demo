@@ -1,17 +1,17 @@
 {
-	"BUILD_DIR" : "/mnt/c/Users/moael/Programming/battle_Arena/build/battle_arena_autogen",
-	"CMAKE_BINARY_DIR" : "/mnt/c/Users/moael/Programming/battle_Arena/build",
-	"CMAKE_CURRENT_BINARY_DIR" : "/mnt/c/Users/moael/Programming/battle_Arena/build",
-	"CMAKE_CURRENT_SOURCE_DIR" : "/mnt/c/Users/moael/Programming/battle_Arena",
+	"BUILD_DIR" : "/mnt/c/Users/moael/Programming/Battle_Arena/build/battle_arena_autogen",
+	"CMAKE_BINARY_DIR" : "/mnt/c/Users/moael/Programming/Battle_Arena/build",
+	"CMAKE_CURRENT_BINARY_DIR" : "/mnt/c/Users/moael/Programming/Battle_Arena/build",
+	"CMAKE_CURRENT_SOURCE_DIR" : "/mnt/c/Users/moael/Programming/Battle_Arena",
 	"CMAKE_EXECUTABLE" : "/usr/bin/cmake",
 	"CMAKE_LIST_FILES" : 
 	[
-		"/mnt/c/Users/moael/Programming/battle_Arena/CMakeLists.txt",
-		"/mnt/c/Users/moael/Programming/battle_Arena/build/CMakeFiles/3.28.3/CMakeSystem.cmake",
+		"/mnt/c/Users/moael/Programming/Battle_Arena/CMakeLists.txt",
+		"/mnt/c/Users/moael/Programming/Battle_Arena/build/CMakeFiles/3.28.3/CMakeSystem.cmake",
 		"/usr/share/cmake-3.28/Modules/CMakeSystemSpecificInitialize.cmake",
 		"/usr/share/cmake-3.28/Modules/Platform/Linux-Initialize.cmake",
-		"/mnt/c/Users/moael/Programming/battle_Arena/build/CMakeFiles/3.28.3/CMakeCCompiler.cmake",
-		"/mnt/c/Users/moael/Programming/battle_Arena/build/CMakeFiles/3.28.3/CMakeCXXCompiler.cmake",
+		"/mnt/c/Users/moael/Programming/Battle_Arena/build/CMakeFiles/3.28.3/CMakeCCompiler.cmake",
+		"/mnt/c/Users/moael/Programming/Battle_Arena/build/CMakeFiles/3.28.3/CMakeCXXCompiler.cmake",
 		"/usr/share/cmake-3.28/Modules/CMakeSystemSpecificInformation.cmake",
 		"/usr/share/cmake-3.28/Modules/CMakeGenericSystem.cmake",
 		"/usr/share/cmake-3.28/Modules/CMakeInitializeConfigs.cmake",
@@ -183,144 +183,176 @@
 		"/usr/lib/x86_64-linux-gnu/cmake/Qt6Widgets/Qt6WidgetsTargets-none.cmake",
 		"/usr/lib/x86_64-linux-gnu/cmake/Qt6Widgets/Qt6WidgetsAdditionalTargetInfo.cmake",
 		"/usr/lib/x86_64-linux-gnu/cmake/Qt6Widgets/Qt6WidgetsVersionlessTargets.cmake",
-		"/usr/lib/x86_64-linux-gnu/cmake/Qt6Widgets/Qt6WidgetsMacros.cmake"
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt6Widgets/Qt6WidgetsMacros.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt6Multimedia/Qt6MultimediaConfigVersion.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt6Multimedia/Qt6MultimediaConfigVersionImpl.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt6Multimedia/Qt6MultimediaConfig.cmake",
+		"/usr/share/cmake-3.28/Modules/CMakeFindDependencyMacro.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt6Multimedia/Qt6MultimediaDependencies.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt6Network/Qt6NetworkConfigVersion.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt6Network/Qt6NetworkConfigVersionImpl.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt6Network/Qt6NetworkConfig.cmake",
+		"/usr/share/cmake-3.28/Modules/CMakeFindDependencyMacro.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt6Network/Qt6NetworkDependencies.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt6Network/Qt6NetworkTargets.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt6Network/Qt6NetworkTargets-none.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt6Network/Qt6NetworkAdditionalTargetInfo.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt6Network/Qt6NetworkVersionlessTargets.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt6Multimedia/Qt6MultimediaTargets.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt6Multimedia/Qt6MultimediaTargets-none.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt6Multimedia/Qt6MultimediaAdditionalTargetInfo.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt6Multimedia/Qt6MultimediaVersionlessTargets.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt6Multimedia/Qt6MultimediaPlugins.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt6Multimedia/Qt6QGstreamerMediaPluginConfig.cmake",
+		"/usr/share/cmake-3.28/Modules/CMakeFindDependencyMacro.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt6Multimedia/Qt6QGstreamerMediaPluginTargets.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt6Multimedia/Qt6QGstreamerMediaPluginTargets-none.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt6Multimedia/Qt6QGstreamerMediaPluginAdditionalTargetInfo.cmake"
 	],
-	"CMAKE_SOURCE_DIR" : "/mnt/c/Users/moael/Programming/battle_Arena",
-	"DEP_FILE" : "/mnt/c/Users/moael/Programming/battle_Arena/build/battle_arena_autogen/deps",
+	"CMAKE_SOURCE_DIR" : "/mnt/c/Users/moael/Programming/Battle_Arena",
+	"DEP_FILE" : "/mnt/c/Users/moael/Programming/Battle_Arena/build/battle_arena_autogen/deps",
 	"DEP_FILE_RULE_NAME" : "battle_arena_autogen/timestamp",
 	"HEADERS" : 
 	[
 		[
-			"/mnt/c/Users/moael/Programming/battle_Arena/include/BattleWidget.h",
+			"/mnt/c/Users/moael/Programming/Battle_Arena/include/BattleWidget.h",
 			"MU",
 			"6YEA5652QU/moc_BattleWidget.cpp",
 			null
 		],
 		[
-			"/mnt/c/Users/moael/Programming/battle_Arena/include/Character.h",
+			"/mnt/c/Users/moael/Programming/Battle_Arena/include/Character.h",
 			"MU",
 			"6YEA5652QU/moc_Character.cpp",
 			null
 		],
 		[
-			"/mnt/c/Users/moael/Programming/battle_Arena/include/DatabaseManager.h",
+			"/mnt/c/Users/moael/Programming/Battle_Arena/include/DatabaseManager.h",
 			"MU",
 			"6YEA5652QU/moc_DatabaseManager.cpp",
 			null
 		],
 		[
-			"/mnt/c/Users/moael/Programming/battle_Arena/include/Enemy.h",
+			"/mnt/c/Users/moael/Programming/Battle_Arena/include/Enemy.h",
 			"MU",
 			"6YEA5652QU/moc_Enemy.cpp",
 			null
 		],
 		[
-			"/mnt/c/Users/moael/Programming/battle_Arena/include/Enums.h",
+			"/mnt/c/Users/moael/Programming/Battle_Arena/include/Enums.h",
 			"MU",
 			"6YEA5652QU/moc_Enums.cpp",
 			null
 		],
 		[
-			"/mnt/c/Users/moael/Programming/battle_Arena/include/GameManager.h",
+			"/mnt/c/Users/moael/Programming/Battle_Arena/include/GameManager.h",
 			"MU",
 			"6YEA5652QU/moc_GameManager.cpp",
 			null
 		],
 		[
-			"/mnt/c/Users/moael/Programming/battle_Arena/include/GameOverPage.h",
+			"/mnt/c/Users/moael/Programming/Battle_Arena/include/GameOverPage.h",
 			"MU",
 			"6YEA5652QU/moc_GameOverPage.cpp",
 			null
 		],
 		[
-			"/mnt/c/Users/moael/Programming/battle_Arena/include/GamePage.h",
+			"/mnt/c/Users/moael/Programming/Battle_Arena/include/GamePage.h",
 			"MU",
 			"6YEA5652QU/moc_GamePage.cpp",
 			null
 		],
 		[
-			"/mnt/c/Users/moael/Programming/battle_Arena/include/InputHandler.h",
+			"/mnt/c/Users/moael/Programming/Battle_Arena/include/InputHandler.h",
 			"MU",
 			"6YEA5652QU/moc_InputHandler.cpp",
 			null
 		],
 		[
-			"/mnt/c/Users/moael/Programming/battle_Arena/include/LeaderboardPage.h",
+			"/mnt/c/Users/moael/Programming/Battle_Arena/include/LeaderboardPage.h",
 			"MU",
 			"6YEA5652QU/moc_LeaderboardPage.cpp",
 			null
 		],
 		[
-			"/mnt/c/Users/moael/Programming/battle_Arena/include/LoginPage.h",
+			"/mnt/c/Users/moael/Programming/Battle_Arena/include/LoginPage.h",
 			"MU",
 			"6YEA5652QU/moc_LoginPage.cpp",
 			null
 		],
 		[
-			"/mnt/c/Users/moael/Programming/battle_Arena/include/MainMenuPage.h",
+			"/mnt/c/Users/moael/Programming/Battle_Arena/include/MainMenuPage.h",
 			"MU",
 			"6YEA5652QU/moc_MainMenuPage.cpp",
 			null
 		],
 		[
-			"/mnt/c/Users/moael/Programming/battle_Arena/include/MainWindow.h",
+			"/mnt/c/Users/moael/Programming/Battle_Arena/include/MainWindow.h",
 			"MU",
 			"6YEA5652QU/moc_MainWindow.cpp",
 			null
 		],
 		[
-			"/mnt/c/Users/moael/Programming/battle_Arena/include/PausePage.h",
+			"/mnt/c/Users/moael/Programming/Battle_Arena/include/PausePage.h",
 			"MU",
 			"6YEA5652QU/moc_PausePage.cpp",
 			null
 		],
 		[
-			"/mnt/c/Users/moael/Programming/battle_Arena/include/Player.h",
+			"/mnt/c/Users/moael/Programming/Battle_Arena/include/Player.h",
 			"MU",
 			"6YEA5652QU/moc_Player.cpp",
 			null
 		],
 		[
-			"/mnt/c/Users/moael/Programming/battle_Arena/include/ProfilePage.h",
+			"/mnt/c/Users/moael/Programming/Battle_Arena/include/ProfilePage.h",
 			"MU",
 			"6YEA5652QU/moc_ProfilePage.cpp",
 			null
 		],
 		[
-			"/mnt/c/Users/moael/Programming/battle_Arena/include/SettingsPage.h",
+			"/mnt/c/Users/moael/Programming/Battle_Arena/include/SettingsPage.h",
 			"MU",
 			"6YEA5652QU/moc_SettingsPage.cpp",
 			null
 		],
 		[
-			"/mnt/c/Users/moael/Programming/battle_Arena/include/SetupPage.h",
+			"/mnt/c/Users/moael/Programming/Battle_Arena/include/SetupPage.h",
 			"MU",
 			"6YEA5652QU/moc_SetupPage.cpp",
 			null
 		],
 		[
-			"/mnt/c/Users/moael/Programming/battle_Arena/include/SoundManager.h",
+			"/mnt/c/Users/moael/Programming/Battle_Arena/include/SoundManager.h",
 			"MU",
 			"6YEA5652QU/moc_SoundManager.cpp",
 			null
 		],
 		[
-			"/mnt/c/Users/moael/Programming/battle_Arena/include/StatisticsPage.h",
+			"/mnt/c/Users/moael/Programming/Battle_Arena/include/StatisticsPage.h",
 			"MU",
 			"6YEA5652QU/moc_StatisticsPage.cpp",
 			null
 		],
 		[
-			"/mnt/c/Users/moael/Programming/battle_Arena/include/WelcomePage.h",
+			"/mnt/c/Users/moael/Programming/Battle_Arena/include/WelcomePage.h",
 			"MU",
 			"6YEA5652QU/moc_WelcomePage.cpp",
 			null
 		]
 	],
 	"HEADER_EXTENSIONS" : [ "h", "hh", "h++", "hm", "hpp", "hxx", "in", "txx" ],
-	"INCLUDE_DIR" : "/mnt/c/Users/moael/Programming/battle_Arena/build/battle_arena_autogen/include",
-	"MOC_COMPILATION_FILE" : "/mnt/c/Users/moael/Programming/battle_Arena/build/battle_arena_autogen/mocs_compilation.cpp",
-	"MOC_DEFINITIONS" : [ "QT_CORE_LIB", "QT_GUI_LIB", "QT_NO_DEBUG", "QT_WIDGETS_LIB" ],
+	"INCLUDE_DIR" : "/mnt/c/Users/moael/Programming/Battle_Arena/build/battle_arena_autogen/include",
+	"MOC_COMPILATION_FILE" : "/mnt/c/Users/moael/Programming/Battle_Arena/build/battle_arena_autogen/mocs_compilation.cpp",
+	"MOC_DEFINITIONS" : 
+	[
+		"QT_CORE_LIB",
+		"QT_GUI_LIB",
+		"QT_MULTIMEDIA_LIB",
+		"QT_NETWORK_LIB",
+		"QT_NO_DEBUG",
+		"QT_WIDGETS_LIB"
+	],
 	"MOC_DEPEND_FILTERS" : 
 	[
 		[
@@ -330,12 +362,15 @@
 	],
 	"MOC_INCLUDES" : 
 	[
-		"/mnt/c/Users/moael/Programming/battle_Arena/include",
+		"/mnt/c/Users/moael/Programming/Battle_Arena/include",
+		"/mnt/c/Users/moael/Programming/Battle_Arena/ui",
 		"/usr/include/x86_64-linux-gnu/qt6/QtWidgets",
 		"/usr/include/x86_64-linux-gnu/qt6",
 		"/usr/include/x86_64-linux-gnu/qt6/QtCore",
 		"/usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++",
 		"/usr/include/x86_64-linux-gnu/qt6/QtGui",
+		"/usr/include/x86_64-linux-gnu/qt6/QtMultimedia",
+		"/usr/include/x86_64-linux-gnu/qt6/QtNetwork",
 		"/usr/include",
 		"/usr/include/c++/13",
 		"/usr/include/x86_64-linux-gnu/c++/13",
@@ -363,127 +398,127 @@
 		"-c",
 		"/usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp"
 	],
-	"MOC_PREDEFS_FILE" : "/mnt/c/Users/moael/Programming/battle_Arena/build/battle_arena_autogen/moc_predefs.h",
+	"MOC_PREDEFS_FILE" : "/mnt/c/Users/moael/Programming/Battle_Arena/build/battle_arena_autogen/moc_predefs.h",
 	"MOC_RELAXED_MODE" : false,
 	"MOC_SKIP" : [],
 	"MULTI_CONFIG" : false,
 	"PARALLEL" : 10,
-	"PARSE_CACHE_FILE" : "/mnt/c/Users/moael/Programming/battle_Arena/build/CMakeFiles/battle_arena_autogen.dir/ParseCache.txt",
+	"PARSE_CACHE_FILE" : "/mnt/c/Users/moael/Programming/Battle_Arena/build/CMakeFiles/battle_arena_autogen.dir/ParseCache.txt",
 	"QT_MOC_EXECUTABLE" : "/usr/lib/qt6/libexec/moc",
 	"QT_UIC_EXECUTABLE" : "/usr/lib/qt6/libexec/uic",
 	"QT_VERSION_MAJOR" : 6,
 	"QT_VERSION_MINOR" : 4,
-	"SETTINGS_FILE" : "/mnt/c/Users/moael/Programming/battle_Arena/build/CMakeFiles/battle_arena_autogen.dir/AutogenUsed.txt",
+	"SETTINGS_FILE" : "/mnt/c/Users/moael/Programming/Battle_Arena/build/CMakeFiles/battle_arena_autogen.dir/AutogenUsed.txt",
 	"SOURCES" : 
 	[
 		[
-			"/mnt/c/Users/moael/Programming/battle_Arena/src/BattleWidget.cpp",
+			"/mnt/c/Users/moael/Programming/Battle_Arena/src/BattleWidget.cpp",
 			"MU",
 			null
 		],
 		[
-			"/mnt/c/Users/moael/Programming/battle_Arena/src/Character.cpp",
+			"/mnt/c/Users/moael/Programming/Battle_Arena/src/Character.cpp",
 			"MU",
 			null
 		],
 		[
-			"/mnt/c/Users/moael/Programming/battle_Arena/src/DatabaseManager.cpp",
+			"/mnt/c/Users/moael/Programming/Battle_Arena/src/DatabaseManager.cpp",
 			"MU",
 			null
 		],
 		[
-			"/mnt/c/Users/moael/Programming/battle_Arena/src/Enemy.cpp",
+			"/mnt/c/Users/moael/Programming/Battle_Arena/src/Enemy.cpp",
 			"MU",
 			null
 		],
 		[
-			"/mnt/c/Users/moael/Programming/battle_Arena/src/GameManager.cpp",
+			"/mnt/c/Users/moael/Programming/Battle_Arena/src/GameManager.cpp",
 			"MU",
 			null
 		],
 		[
-			"/mnt/c/Users/moael/Programming/battle_Arena/src/GameOverPage.cpp",
+			"/mnt/c/Users/moael/Programming/Battle_Arena/src/GameOverPage.cpp",
 			"MU",
 			null
 		],
 		[
-			"/mnt/c/Users/moael/Programming/battle_Arena/src/GamePage.cpp",
+			"/mnt/c/Users/moael/Programming/Battle_Arena/src/GamePage.cpp",
 			"MU",
 			null
 		],
 		[
-			"/mnt/c/Users/moael/Programming/battle_Arena/src/InputHandler.cpp",
+			"/mnt/c/Users/moael/Programming/Battle_Arena/src/InputHandler.cpp",
 			"MU",
 			null
 		],
 		[
-			"/mnt/c/Users/moael/Programming/battle_Arena/src/LeaderboardPage.cpp",
+			"/mnt/c/Users/moael/Programming/Battle_Arena/src/LeaderboardPage.cpp",
 			"MU",
 			null
 		],
 		[
-			"/mnt/c/Users/moael/Programming/battle_Arena/src/LoginPage.cpp",
+			"/mnt/c/Users/moael/Programming/Battle_Arena/src/LoginPage.cpp",
 			"MU",
 			null
 		],
 		[
-			"/mnt/c/Users/moael/Programming/battle_Arena/src/MainMenuPage.cpp",
+			"/mnt/c/Users/moael/Programming/Battle_Arena/src/MainMenuPage.cpp",
 			"MU",
 			null
 		],
 		[
-			"/mnt/c/Users/moael/Programming/battle_Arena/src/MainWindow.cpp",
+			"/mnt/c/Users/moael/Programming/Battle_Arena/src/MainWindow.cpp",
 			"MU",
 			null
 		],
 		[
-			"/mnt/c/Users/moael/Programming/battle_Arena/src/PausePage.cpp",
+			"/mnt/c/Users/moael/Programming/Battle_Arena/src/PausePage.cpp",
 			"MU",
 			null
 		],
 		[
-			"/mnt/c/Users/moael/Programming/battle_Arena/src/Player.cpp",
+			"/mnt/c/Users/moael/Programming/Battle_Arena/src/Player.cpp",
 			"MU",
 			null
 		],
 		[
-			"/mnt/c/Users/moael/Programming/battle_Arena/src/ProfilePage.cpp",
+			"/mnt/c/Users/moael/Programming/Battle_Arena/src/ProfilePage.cpp",
 			"MU",
 			null
 		],
 		[
-			"/mnt/c/Users/moael/Programming/battle_Arena/src/SettingsPage.cpp",
+			"/mnt/c/Users/moael/Programming/Battle_Arena/src/SettingsPage.cpp",
 			"MU",
 			null
 		],
 		[
-			"/mnt/c/Users/moael/Programming/battle_Arena/src/SetupPage.cpp",
+			"/mnt/c/Users/moael/Programming/Battle_Arena/src/SetupPage.cpp",
 			"MU",
 			null
 		],
 		[
-			"/mnt/c/Users/moael/Programming/battle_Arena/src/SoundManager.cpp",
+			"/mnt/c/Users/moael/Programming/Battle_Arena/src/SoundManager.cpp",
 			"MU",
 			null
 		],
 		[
-			"/mnt/c/Users/moael/Programming/battle_Arena/src/StatisticsPage.cpp",
+			"/mnt/c/Users/moael/Programming/Battle_Arena/src/StatisticsPage.cpp",
 			"MU",
 			null
 		],
 		[
-			"/mnt/c/Users/moael/Programming/battle_Arena/src/WelcomePage.cpp",
+			"/mnt/c/Users/moael/Programming/Battle_Arena/src/WelcomePage.cpp",
 			"MU",
 			null
 		],
 		[
-			"/mnt/c/Users/moael/Programming/battle_Arena/src/main.cpp",
+			"/mnt/c/Users/moael/Programming/Battle_Arena/src/main.cpp",
 			"MU",
 			null
 		]
 	],
 	"UIC_OPTIONS" : [],
-	"UIC_SEARCH_PATHS" : [],
+	"UIC_SEARCH_PATHS" : [ "/mnt/c/Users/moael/Programming/Battle_Arena/ui" ],
 	"UIC_SKIP" : [],
 	"UIC_UI_FILES" : [],
 	"VERBOSITY" : 0

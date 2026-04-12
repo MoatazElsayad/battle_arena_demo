@@ -2,14 +2,14 @@
 #define STATISTICSPAGE_H
 
 #include <QWidget>
-#include <QPushButton>
-#include <QLabel>
+#include "ui_StatisticsPage.h"
 
 class StatisticsPage : public QWidget {
     Q_OBJECT
 
 public:
     explicit StatisticsPage(QWidget* parent = nullptr);
+    ~StatisticsPage();
 
     void loadStats();
 
@@ -20,15 +20,7 @@ private slots:
     void onBackClicked();
 
 private:
-    QLabel* totalGamesLabel_;
-    QLabel* winsLabel_;
-    QLabel* lossesLabel_;
-    QLabel* winRateLabel_;
-    QLabel* highestScoreLabel_;
-    QLabel* highestLevelLabel_;
-    QLabel* totalDamageDealtLabel_;
-    QLabel* totalDamageTakenLabel_;
-    QLabel* enemiesDefeatedLabel_;
+    Ui::StatisticsPage* ui;
 };
 
 #endif // STATISTICSPAGE_H

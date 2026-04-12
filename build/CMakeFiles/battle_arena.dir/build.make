@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /mnt/c/Users/moael/Programming/battle_Arena
+CMAKE_SOURCE_DIR = /mnt/c/Users/moael/Programming/Battle_Arena
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /mnt/c/Users/moael/Programming/battle_Arena/build
+CMAKE_BINARY_DIR = /mnt/c/Users/moael/Programming/Battle_Arena/build
 
 # Include any dependencies generated for this target.
 include CMakeFiles/battle_arena.dir/depend.make
@@ -72,317 +72,317 @@ include CMakeFiles/battle_arena.dir/flags.make
 battle_arena_autogen/timestamp: /usr/lib/qt6/libexec/moc
 battle_arena_autogen/timestamp: /usr/lib/qt6/libexec/uic
 battle_arena_autogen/timestamp: CMakeFiles/battle_arena.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/mnt/c/Users/moael/Programming/battle_Arena/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC and UIC for target battle_arena"
-	/usr/bin/cmake -E cmake_autogen /mnt/c/Users/moael/Programming/battle_Arena/build/CMakeFiles/battle_arena_autogen.dir/AutogenInfo.json ""
-	/usr/bin/cmake -E touch /mnt/c/Users/moael/Programming/battle_Arena/build/battle_arena_autogen/timestamp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/mnt/c/Users/moael/Programming/Battle_Arena/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC and UIC for target battle_arena"
+	/usr/bin/cmake -E cmake_autogen /mnt/c/Users/moael/Programming/Battle_Arena/build/CMakeFiles/battle_arena_autogen.dir/AutogenInfo.json ""
+	/usr/bin/cmake -E touch /mnt/c/Users/moael/Programming/Battle_Arena/build/battle_arena_autogen/timestamp
 
 CMakeFiles/battle_arena.dir/battle_arena_autogen/mocs_compilation.cpp.o: CMakeFiles/battle_arena.dir/flags.make
 CMakeFiles/battle_arena.dir/battle_arena_autogen/mocs_compilation.cpp.o: battle_arena_autogen/mocs_compilation.cpp
 CMakeFiles/battle_arena.dir/battle_arena_autogen/mocs_compilation.cpp.o: CMakeFiles/battle_arena.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/moael/Programming/battle_Arena/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/battle_arena.dir/battle_arena_autogen/mocs_compilation.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/battle_arena.dir/battle_arena_autogen/mocs_compilation.cpp.o -MF CMakeFiles/battle_arena.dir/battle_arena_autogen/mocs_compilation.cpp.o.d -o CMakeFiles/battle_arena.dir/battle_arena_autogen/mocs_compilation.cpp.o -c /mnt/c/Users/moael/Programming/battle_Arena/build/battle_arena_autogen/mocs_compilation.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/moael/Programming/Battle_Arena/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/battle_arena.dir/battle_arena_autogen/mocs_compilation.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/battle_arena.dir/battle_arena_autogen/mocs_compilation.cpp.o -MF CMakeFiles/battle_arena.dir/battle_arena_autogen/mocs_compilation.cpp.o.d -o CMakeFiles/battle_arena.dir/battle_arena_autogen/mocs_compilation.cpp.o -c /mnt/c/Users/moael/Programming/Battle_Arena/build/battle_arena_autogen/mocs_compilation.cpp
 
 CMakeFiles/battle_arena.dir/battle_arena_autogen/mocs_compilation.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/battle_arena.dir/battle_arena_autogen/mocs_compilation.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/moael/Programming/battle_Arena/build/battle_arena_autogen/mocs_compilation.cpp > CMakeFiles/battle_arena.dir/battle_arena_autogen/mocs_compilation.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/moael/Programming/Battle_Arena/build/battle_arena_autogen/mocs_compilation.cpp > CMakeFiles/battle_arena.dir/battle_arena_autogen/mocs_compilation.cpp.i
 
 CMakeFiles/battle_arena.dir/battle_arena_autogen/mocs_compilation.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/battle_arena.dir/battle_arena_autogen/mocs_compilation.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/moael/Programming/battle_Arena/build/battle_arena_autogen/mocs_compilation.cpp -o CMakeFiles/battle_arena.dir/battle_arena_autogen/mocs_compilation.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/moael/Programming/Battle_Arena/build/battle_arena_autogen/mocs_compilation.cpp -o CMakeFiles/battle_arena.dir/battle_arena_autogen/mocs_compilation.cpp.s
 
 CMakeFiles/battle_arena.dir/src/Character.cpp.o: CMakeFiles/battle_arena.dir/flags.make
-CMakeFiles/battle_arena.dir/src/Character.cpp.o: /mnt/c/Users/moael/Programming/battle_Arena/src/Character.cpp
+CMakeFiles/battle_arena.dir/src/Character.cpp.o: /mnt/c/Users/moael/Programming/Battle_Arena/src/Character.cpp
 CMakeFiles/battle_arena.dir/src/Character.cpp.o: CMakeFiles/battle_arena.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/moael/Programming/battle_Arena/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/battle_arena.dir/src/Character.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/battle_arena.dir/src/Character.cpp.o -MF CMakeFiles/battle_arena.dir/src/Character.cpp.o.d -o CMakeFiles/battle_arena.dir/src/Character.cpp.o -c /mnt/c/Users/moael/Programming/battle_Arena/src/Character.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/moael/Programming/Battle_Arena/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/battle_arena.dir/src/Character.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/battle_arena.dir/src/Character.cpp.o -MF CMakeFiles/battle_arena.dir/src/Character.cpp.o.d -o CMakeFiles/battle_arena.dir/src/Character.cpp.o -c /mnt/c/Users/moael/Programming/Battle_Arena/src/Character.cpp
 
 CMakeFiles/battle_arena.dir/src/Character.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/battle_arena.dir/src/Character.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/moael/Programming/battle_Arena/src/Character.cpp > CMakeFiles/battle_arena.dir/src/Character.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/moael/Programming/Battle_Arena/src/Character.cpp > CMakeFiles/battle_arena.dir/src/Character.cpp.i
 
 CMakeFiles/battle_arena.dir/src/Character.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/battle_arena.dir/src/Character.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/moael/Programming/battle_Arena/src/Character.cpp -o CMakeFiles/battle_arena.dir/src/Character.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/moael/Programming/Battle_Arena/src/Character.cpp -o CMakeFiles/battle_arena.dir/src/Character.cpp.s
 
 CMakeFiles/battle_arena.dir/src/Player.cpp.o: CMakeFiles/battle_arena.dir/flags.make
-CMakeFiles/battle_arena.dir/src/Player.cpp.o: /mnt/c/Users/moael/Programming/battle_Arena/src/Player.cpp
+CMakeFiles/battle_arena.dir/src/Player.cpp.o: /mnt/c/Users/moael/Programming/Battle_Arena/src/Player.cpp
 CMakeFiles/battle_arena.dir/src/Player.cpp.o: CMakeFiles/battle_arena.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/moael/Programming/battle_Arena/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/battle_arena.dir/src/Player.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/battle_arena.dir/src/Player.cpp.o -MF CMakeFiles/battle_arena.dir/src/Player.cpp.o.d -o CMakeFiles/battle_arena.dir/src/Player.cpp.o -c /mnt/c/Users/moael/Programming/battle_Arena/src/Player.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/moael/Programming/Battle_Arena/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/battle_arena.dir/src/Player.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/battle_arena.dir/src/Player.cpp.o -MF CMakeFiles/battle_arena.dir/src/Player.cpp.o.d -o CMakeFiles/battle_arena.dir/src/Player.cpp.o -c /mnt/c/Users/moael/Programming/Battle_Arena/src/Player.cpp
 
 CMakeFiles/battle_arena.dir/src/Player.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/battle_arena.dir/src/Player.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/moael/Programming/battle_Arena/src/Player.cpp > CMakeFiles/battle_arena.dir/src/Player.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/moael/Programming/Battle_Arena/src/Player.cpp > CMakeFiles/battle_arena.dir/src/Player.cpp.i
 
 CMakeFiles/battle_arena.dir/src/Player.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/battle_arena.dir/src/Player.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/moael/Programming/battle_Arena/src/Player.cpp -o CMakeFiles/battle_arena.dir/src/Player.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/moael/Programming/Battle_Arena/src/Player.cpp -o CMakeFiles/battle_arena.dir/src/Player.cpp.s
 
 CMakeFiles/battle_arena.dir/src/Enemy.cpp.o: CMakeFiles/battle_arena.dir/flags.make
-CMakeFiles/battle_arena.dir/src/Enemy.cpp.o: /mnt/c/Users/moael/Programming/battle_Arena/src/Enemy.cpp
+CMakeFiles/battle_arena.dir/src/Enemy.cpp.o: /mnt/c/Users/moael/Programming/Battle_Arena/src/Enemy.cpp
 CMakeFiles/battle_arena.dir/src/Enemy.cpp.o: CMakeFiles/battle_arena.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/moael/Programming/battle_Arena/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/battle_arena.dir/src/Enemy.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/battle_arena.dir/src/Enemy.cpp.o -MF CMakeFiles/battle_arena.dir/src/Enemy.cpp.o.d -o CMakeFiles/battle_arena.dir/src/Enemy.cpp.o -c /mnt/c/Users/moael/Programming/battle_Arena/src/Enemy.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/moael/Programming/Battle_Arena/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/battle_arena.dir/src/Enemy.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/battle_arena.dir/src/Enemy.cpp.o -MF CMakeFiles/battle_arena.dir/src/Enemy.cpp.o.d -o CMakeFiles/battle_arena.dir/src/Enemy.cpp.o -c /mnt/c/Users/moael/Programming/Battle_Arena/src/Enemy.cpp
 
 CMakeFiles/battle_arena.dir/src/Enemy.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/battle_arena.dir/src/Enemy.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/moael/Programming/battle_Arena/src/Enemy.cpp > CMakeFiles/battle_arena.dir/src/Enemy.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/moael/Programming/Battle_Arena/src/Enemy.cpp > CMakeFiles/battle_arena.dir/src/Enemy.cpp.i
 
 CMakeFiles/battle_arena.dir/src/Enemy.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/battle_arena.dir/src/Enemy.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/moael/Programming/battle_Arena/src/Enemy.cpp -o CMakeFiles/battle_arena.dir/src/Enemy.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/moael/Programming/Battle_Arena/src/Enemy.cpp -o CMakeFiles/battle_arena.dir/src/Enemy.cpp.s
 
 CMakeFiles/battle_arena.dir/src/GameManager.cpp.o: CMakeFiles/battle_arena.dir/flags.make
-CMakeFiles/battle_arena.dir/src/GameManager.cpp.o: /mnt/c/Users/moael/Programming/battle_Arena/src/GameManager.cpp
+CMakeFiles/battle_arena.dir/src/GameManager.cpp.o: /mnt/c/Users/moael/Programming/Battle_Arena/src/GameManager.cpp
 CMakeFiles/battle_arena.dir/src/GameManager.cpp.o: CMakeFiles/battle_arena.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/moael/Programming/battle_Arena/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/battle_arena.dir/src/GameManager.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/battle_arena.dir/src/GameManager.cpp.o -MF CMakeFiles/battle_arena.dir/src/GameManager.cpp.o.d -o CMakeFiles/battle_arena.dir/src/GameManager.cpp.o -c /mnt/c/Users/moael/Programming/battle_Arena/src/GameManager.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/moael/Programming/Battle_Arena/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/battle_arena.dir/src/GameManager.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/battle_arena.dir/src/GameManager.cpp.o -MF CMakeFiles/battle_arena.dir/src/GameManager.cpp.o.d -o CMakeFiles/battle_arena.dir/src/GameManager.cpp.o -c /mnt/c/Users/moael/Programming/Battle_Arena/src/GameManager.cpp
 
 CMakeFiles/battle_arena.dir/src/GameManager.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/battle_arena.dir/src/GameManager.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/moael/Programming/battle_Arena/src/GameManager.cpp > CMakeFiles/battle_arena.dir/src/GameManager.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/moael/Programming/Battle_Arena/src/GameManager.cpp > CMakeFiles/battle_arena.dir/src/GameManager.cpp.i
 
 CMakeFiles/battle_arena.dir/src/GameManager.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/battle_arena.dir/src/GameManager.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/moael/Programming/battle_Arena/src/GameManager.cpp -o CMakeFiles/battle_arena.dir/src/GameManager.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/moael/Programming/Battle_Arena/src/GameManager.cpp -o CMakeFiles/battle_arena.dir/src/GameManager.cpp.s
 
 CMakeFiles/battle_arena.dir/src/InputHandler.cpp.o: CMakeFiles/battle_arena.dir/flags.make
-CMakeFiles/battle_arena.dir/src/InputHandler.cpp.o: /mnt/c/Users/moael/Programming/battle_Arena/src/InputHandler.cpp
+CMakeFiles/battle_arena.dir/src/InputHandler.cpp.o: /mnt/c/Users/moael/Programming/Battle_Arena/src/InputHandler.cpp
 CMakeFiles/battle_arena.dir/src/InputHandler.cpp.o: CMakeFiles/battle_arena.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/moael/Programming/battle_Arena/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/battle_arena.dir/src/InputHandler.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/battle_arena.dir/src/InputHandler.cpp.o -MF CMakeFiles/battle_arena.dir/src/InputHandler.cpp.o.d -o CMakeFiles/battle_arena.dir/src/InputHandler.cpp.o -c /mnt/c/Users/moael/Programming/battle_Arena/src/InputHandler.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/moael/Programming/Battle_Arena/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/battle_arena.dir/src/InputHandler.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/battle_arena.dir/src/InputHandler.cpp.o -MF CMakeFiles/battle_arena.dir/src/InputHandler.cpp.o.d -o CMakeFiles/battle_arena.dir/src/InputHandler.cpp.o -c /mnt/c/Users/moael/Programming/Battle_Arena/src/InputHandler.cpp
 
 CMakeFiles/battle_arena.dir/src/InputHandler.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/battle_arena.dir/src/InputHandler.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/moael/Programming/battle_Arena/src/InputHandler.cpp > CMakeFiles/battle_arena.dir/src/InputHandler.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/moael/Programming/Battle_Arena/src/InputHandler.cpp > CMakeFiles/battle_arena.dir/src/InputHandler.cpp.i
 
 CMakeFiles/battle_arena.dir/src/InputHandler.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/battle_arena.dir/src/InputHandler.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/moael/Programming/battle_Arena/src/InputHandler.cpp -o CMakeFiles/battle_arena.dir/src/InputHandler.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/moael/Programming/Battle_Arena/src/InputHandler.cpp -o CMakeFiles/battle_arena.dir/src/InputHandler.cpp.s
 
 CMakeFiles/battle_arena.dir/src/DatabaseManager.cpp.o: CMakeFiles/battle_arena.dir/flags.make
-CMakeFiles/battle_arena.dir/src/DatabaseManager.cpp.o: /mnt/c/Users/moael/Programming/battle_Arena/src/DatabaseManager.cpp
+CMakeFiles/battle_arena.dir/src/DatabaseManager.cpp.o: /mnt/c/Users/moael/Programming/Battle_Arena/src/DatabaseManager.cpp
 CMakeFiles/battle_arena.dir/src/DatabaseManager.cpp.o: CMakeFiles/battle_arena.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/moael/Programming/battle_Arena/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/battle_arena.dir/src/DatabaseManager.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/battle_arena.dir/src/DatabaseManager.cpp.o -MF CMakeFiles/battle_arena.dir/src/DatabaseManager.cpp.o.d -o CMakeFiles/battle_arena.dir/src/DatabaseManager.cpp.o -c /mnt/c/Users/moael/Programming/battle_Arena/src/DatabaseManager.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/moael/Programming/Battle_Arena/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/battle_arena.dir/src/DatabaseManager.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/battle_arena.dir/src/DatabaseManager.cpp.o -MF CMakeFiles/battle_arena.dir/src/DatabaseManager.cpp.o.d -o CMakeFiles/battle_arena.dir/src/DatabaseManager.cpp.o -c /mnt/c/Users/moael/Programming/Battle_Arena/src/DatabaseManager.cpp
 
 CMakeFiles/battle_arena.dir/src/DatabaseManager.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/battle_arena.dir/src/DatabaseManager.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/moael/Programming/battle_Arena/src/DatabaseManager.cpp > CMakeFiles/battle_arena.dir/src/DatabaseManager.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/moael/Programming/Battle_Arena/src/DatabaseManager.cpp > CMakeFiles/battle_arena.dir/src/DatabaseManager.cpp.i
 
 CMakeFiles/battle_arena.dir/src/DatabaseManager.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/battle_arena.dir/src/DatabaseManager.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/moael/Programming/battle_Arena/src/DatabaseManager.cpp -o CMakeFiles/battle_arena.dir/src/DatabaseManager.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/moael/Programming/Battle_Arena/src/DatabaseManager.cpp -o CMakeFiles/battle_arena.dir/src/DatabaseManager.cpp.s
 
 CMakeFiles/battle_arena.dir/src/BattleWidget.cpp.o: CMakeFiles/battle_arena.dir/flags.make
-CMakeFiles/battle_arena.dir/src/BattleWidget.cpp.o: /mnt/c/Users/moael/Programming/battle_Arena/src/BattleWidget.cpp
+CMakeFiles/battle_arena.dir/src/BattleWidget.cpp.o: /mnt/c/Users/moael/Programming/Battle_Arena/src/BattleWidget.cpp
 CMakeFiles/battle_arena.dir/src/BattleWidget.cpp.o: CMakeFiles/battle_arena.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/moael/Programming/battle_Arena/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/battle_arena.dir/src/BattleWidget.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/battle_arena.dir/src/BattleWidget.cpp.o -MF CMakeFiles/battle_arena.dir/src/BattleWidget.cpp.o.d -o CMakeFiles/battle_arena.dir/src/BattleWidget.cpp.o -c /mnt/c/Users/moael/Programming/battle_Arena/src/BattleWidget.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/moael/Programming/Battle_Arena/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/battle_arena.dir/src/BattleWidget.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/battle_arena.dir/src/BattleWidget.cpp.o -MF CMakeFiles/battle_arena.dir/src/BattleWidget.cpp.o.d -o CMakeFiles/battle_arena.dir/src/BattleWidget.cpp.o -c /mnt/c/Users/moael/Programming/Battle_Arena/src/BattleWidget.cpp
 
 CMakeFiles/battle_arena.dir/src/BattleWidget.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/battle_arena.dir/src/BattleWidget.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/moael/Programming/battle_Arena/src/BattleWidget.cpp > CMakeFiles/battle_arena.dir/src/BattleWidget.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/moael/Programming/Battle_Arena/src/BattleWidget.cpp > CMakeFiles/battle_arena.dir/src/BattleWidget.cpp.i
 
 CMakeFiles/battle_arena.dir/src/BattleWidget.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/battle_arena.dir/src/BattleWidget.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/moael/Programming/battle_Arena/src/BattleWidget.cpp -o CMakeFiles/battle_arena.dir/src/BattleWidget.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/moael/Programming/Battle_Arena/src/BattleWidget.cpp -o CMakeFiles/battle_arena.dir/src/BattleWidget.cpp.s
 
 CMakeFiles/battle_arena.dir/src/MainWindow.cpp.o: CMakeFiles/battle_arena.dir/flags.make
-CMakeFiles/battle_arena.dir/src/MainWindow.cpp.o: /mnt/c/Users/moael/Programming/battle_Arena/src/MainWindow.cpp
+CMakeFiles/battle_arena.dir/src/MainWindow.cpp.o: /mnt/c/Users/moael/Programming/Battle_Arena/src/MainWindow.cpp
 CMakeFiles/battle_arena.dir/src/MainWindow.cpp.o: CMakeFiles/battle_arena.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/moael/Programming/battle_Arena/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/battle_arena.dir/src/MainWindow.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/battle_arena.dir/src/MainWindow.cpp.o -MF CMakeFiles/battle_arena.dir/src/MainWindow.cpp.o.d -o CMakeFiles/battle_arena.dir/src/MainWindow.cpp.o -c /mnt/c/Users/moael/Programming/battle_Arena/src/MainWindow.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/moael/Programming/Battle_Arena/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/battle_arena.dir/src/MainWindow.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/battle_arena.dir/src/MainWindow.cpp.o -MF CMakeFiles/battle_arena.dir/src/MainWindow.cpp.o.d -o CMakeFiles/battle_arena.dir/src/MainWindow.cpp.o -c /mnt/c/Users/moael/Programming/Battle_Arena/src/MainWindow.cpp
 
 CMakeFiles/battle_arena.dir/src/MainWindow.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/battle_arena.dir/src/MainWindow.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/moael/Programming/battle_Arena/src/MainWindow.cpp > CMakeFiles/battle_arena.dir/src/MainWindow.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/moael/Programming/Battle_Arena/src/MainWindow.cpp > CMakeFiles/battle_arena.dir/src/MainWindow.cpp.i
 
 CMakeFiles/battle_arena.dir/src/MainWindow.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/battle_arena.dir/src/MainWindow.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/moael/Programming/battle_Arena/src/MainWindow.cpp -o CMakeFiles/battle_arena.dir/src/MainWindow.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/moael/Programming/Battle_Arena/src/MainWindow.cpp -o CMakeFiles/battle_arena.dir/src/MainWindow.cpp.s
 
 CMakeFiles/battle_arena.dir/src/WelcomePage.cpp.o: CMakeFiles/battle_arena.dir/flags.make
-CMakeFiles/battle_arena.dir/src/WelcomePage.cpp.o: /mnt/c/Users/moael/Programming/battle_Arena/src/WelcomePage.cpp
+CMakeFiles/battle_arena.dir/src/WelcomePage.cpp.o: /mnt/c/Users/moael/Programming/Battle_Arena/src/WelcomePage.cpp
 CMakeFiles/battle_arena.dir/src/WelcomePage.cpp.o: CMakeFiles/battle_arena.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/moael/Programming/battle_Arena/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/battle_arena.dir/src/WelcomePage.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/battle_arena.dir/src/WelcomePage.cpp.o -MF CMakeFiles/battle_arena.dir/src/WelcomePage.cpp.o.d -o CMakeFiles/battle_arena.dir/src/WelcomePage.cpp.o -c /mnt/c/Users/moael/Programming/battle_Arena/src/WelcomePage.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/moael/Programming/Battle_Arena/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/battle_arena.dir/src/WelcomePage.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/battle_arena.dir/src/WelcomePage.cpp.o -MF CMakeFiles/battle_arena.dir/src/WelcomePage.cpp.o.d -o CMakeFiles/battle_arena.dir/src/WelcomePage.cpp.o -c /mnt/c/Users/moael/Programming/Battle_Arena/src/WelcomePage.cpp
 
 CMakeFiles/battle_arena.dir/src/WelcomePage.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/battle_arena.dir/src/WelcomePage.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/moael/Programming/battle_Arena/src/WelcomePage.cpp > CMakeFiles/battle_arena.dir/src/WelcomePage.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/moael/Programming/Battle_Arena/src/WelcomePage.cpp > CMakeFiles/battle_arena.dir/src/WelcomePage.cpp.i
 
 CMakeFiles/battle_arena.dir/src/WelcomePage.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/battle_arena.dir/src/WelcomePage.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/moael/Programming/battle_Arena/src/WelcomePage.cpp -o CMakeFiles/battle_arena.dir/src/WelcomePage.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/moael/Programming/Battle_Arena/src/WelcomePage.cpp -o CMakeFiles/battle_arena.dir/src/WelcomePage.cpp.s
 
 CMakeFiles/battle_arena.dir/src/LoginPage.cpp.o: CMakeFiles/battle_arena.dir/flags.make
-CMakeFiles/battle_arena.dir/src/LoginPage.cpp.o: /mnt/c/Users/moael/Programming/battle_Arena/src/LoginPage.cpp
+CMakeFiles/battle_arena.dir/src/LoginPage.cpp.o: /mnt/c/Users/moael/Programming/Battle_Arena/src/LoginPage.cpp
 CMakeFiles/battle_arena.dir/src/LoginPage.cpp.o: CMakeFiles/battle_arena.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/moael/Programming/battle_Arena/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/battle_arena.dir/src/LoginPage.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/battle_arena.dir/src/LoginPage.cpp.o -MF CMakeFiles/battle_arena.dir/src/LoginPage.cpp.o.d -o CMakeFiles/battle_arena.dir/src/LoginPage.cpp.o -c /mnt/c/Users/moael/Programming/battle_Arena/src/LoginPage.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/moael/Programming/Battle_Arena/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/battle_arena.dir/src/LoginPage.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/battle_arena.dir/src/LoginPage.cpp.o -MF CMakeFiles/battle_arena.dir/src/LoginPage.cpp.o.d -o CMakeFiles/battle_arena.dir/src/LoginPage.cpp.o -c /mnt/c/Users/moael/Programming/Battle_Arena/src/LoginPage.cpp
 
 CMakeFiles/battle_arena.dir/src/LoginPage.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/battle_arena.dir/src/LoginPage.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/moael/Programming/battle_Arena/src/LoginPage.cpp > CMakeFiles/battle_arena.dir/src/LoginPage.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/moael/Programming/Battle_Arena/src/LoginPage.cpp > CMakeFiles/battle_arena.dir/src/LoginPage.cpp.i
 
 CMakeFiles/battle_arena.dir/src/LoginPage.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/battle_arena.dir/src/LoginPage.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/moael/Programming/battle_Arena/src/LoginPage.cpp -o CMakeFiles/battle_arena.dir/src/LoginPage.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/moael/Programming/Battle_Arena/src/LoginPage.cpp -o CMakeFiles/battle_arena.dir/src/LoginPage.cpp.s
 
 CMakeFiles/battle_arena.dir/src/SetupPage.cpp.o: CMakeFiles/battle_arena.dir/flags.make
-CMakeFiles/battle_arena.dir/src/SetupPage.cpp.o: /mnt/c/Users/moael/Programming/battle_Arena/src/SetupPage.cpp
+CMakeFiles/battle_arena.dir/src/SetupPage.cpp.o: /mnt/c/Users/moael/Programming/Battle_Arena/src/SetupPage.cpp
 CMakeFiles/battle_arena.dir/src/SetupPage.cpp.o: CMakeFiles/battle_arena.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/moael/Programming/battle_Arena/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/battle_arena.dir/src/SetupPage.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/battle_arena.dir/src/SetupPage.cpp.o -MF CMakeFiles/battle_arena.dir/src/SetupPage.cpp.o.d -o CMakeFiles/battle_arena.dir/src/SetupPage.cpp.o -c /mnt/c/Users/moael/Programming/battle_Arena/src/SetupPage.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/moael/Programming/Battle_Arena/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/battle_arena.dir/src/SetupPage.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/battle_arena.dir/src/SetupPage.cpp.o -MF CMakeFiles/battle_arena.dir/src/SetupPage.cpp.o.d -o CMakeFiles/battle_arena.dir/src/SetupPage.cpp.o -c /mnt/c/Users/moael/Programming/Battle_Arena/src/SetupPage.cpp
 
 CMakeFiles/battle_arena.dir/src/SetupPage.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/battle_arena.dir/src/SetupPage.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/moael/Programming/battle_Arena/src/SetupPage.cpp > CMakeFiles/battle_arena.dir/src/SetupPage.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/moael/Programming/Battle_Arena/src/SetupPage.cpp > CMakeFiles/battle_arena.dir/src/SetupPage.cpp.i
 
 CMakeFiles/battle_arena.dir/src/SetupPage.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/battle_arena.dir/src/SetupPage.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/moael/Programming/battle_Arena/src/SetupPage.cpp -o CMakeFiles/battle_arena.dir/src/SetupPage.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/moael/Programming/Battle_Arena/src/SetupPage.cpp -o CMakeFiles/battle_arena.dir/src/SetupPage.cpp.s
 
 CMakeFiles/battle_arena.dir/src/ProfilePage.cpp.o: CMakeFiles/battle_arena.dir/flags.make
-CMakeFiles/battle_arena.dir/src/ProfilePage.cpp.o: /mnt/c/Users/moael/Programming/battle_Arena/src/ProfilePage.cpp
+CMakeFiles/battle_arena.dir/src/ProfilePage.cpp.o: /mnt/c/Users/moael/Programming/Battle_Arena/src/ProfilePage.cpp
 CMakeFiles/battle_arena.dir/src/ProfilePage.cpp.o: CMakeFiles/battle_arena.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/moael/Programming/battle_Arena/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/battle_arena.dir/src/ProfilePage.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/battle_arena.dir/src/ProfilePage.cpp.o -MF CMakeFiles/battle_arena.dir/src/ProfilePage.cpp.o.d -o CMakeFiles/battle_arena.dir/src/ProfilePage.cpp.o -c /mnt/c/Users/moael/Programming/battle_Arena/src/ProfilePage.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/moael/Programming/Battle_Arena/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/battle_arena.dir/src/ProfilePage.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/battle_arena.dir/src/ProfilePage.cpp.o -MF CMakeFiles/battle_arena.dir/src/ProfilePage.cpp.o.d -o CMakeFiles/battle_arena.dir/src/ProfilePage.cpp.o -c /mnt/c/Users/moael/Programming/Battle_Arena/src/ProfilePage.cpp
 
 CMakeFiles/battle_arena.dir/src/ProfilePage.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/battle_arena.dir/src/ProfilePage.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/moael/Programming/battle_Arena/src/ProfilePage.cpp > CMakeFiles/battle_arena.dir/src/ProfilePage.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/moael/Programming/Battle_Arena/src/ProfilePage.cpp > CMakeFiles/battle_arena.dir/src/ProfilePage.cpp.i
 
 CMakeFiles/battle_arena.dir/src/ProfilePage.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/battle_arena.dir/src/ProfilePage.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/moael/Programming/battle_Arena/src/ProfilePage.cpp -o CMakeFiles/battle_arena.dir/src/ProfilePage.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/moael/Programming/Battle_Arena/src/ProfilePage.cpp -o CMakeFiles/battle_arena.dir/src/ProfilePage.cpp.s
 
 CMakeFiles/battle_arena.dir/src/SettingsPage.cpp.o: CMakeFiles/battle_arena.dir/flags.make
-CMakeFiles/battle_arena.dir/src/SettingsPage.cpp.o: /mnt/c/Users/moael/Programming/battle_Arena/src/SettingsPage.cpp
+CMakeFiles/battle_arena.dir/src/SettingsPage.cpp.o: /mnt/c/Users/moael/Programming/Battle_Arena/src/SettingsPage.cpp
 CMakeFiles/battle_arena.dir/src/SettingsPage.cpp.o: CMakeFiles/battle_arena.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/moael/Programming/battle_Arena/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/battle_arena.dir/src/SettingsPage.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/battle_arena.dir/src/SettingsPage.cpp.o -MF CMakeFiles/battle_arena.dir/src/SettingsPage.cpp.o.d -o CMakeFiles/battle_arena.dir/src/SettingsPage.cpp.o -c /mnt/c/Users/moael/Programming/battle_Arena/src/SettingsPage.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/moael/Programming/Battle_Arena/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/battle_arena.dir/src/SettingsPage.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/battle_arena.dir/src/SettingsPage.cpp.o -MF CMakeFiles/battle_arena.dir/src/SettingsPage.cpp.o.d -o CMakeFiles/battle_arena.dir/src/SettingsPage.cpp.o -c /mnt/c/Users/moael/Programming/Battle_Arena/src/SettingsPage.cpp
 
 CMakeFiles/battle_arena.dir/src/SettingsPage.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/battle_arena.dir/src/SettingsPage.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/moael/Programming/battle_Arena/src/SettingsPage.cpp > CMakeFiles/battle_arena.dir/src/SettingsPage.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/moael/Programming/Battle_Arena/src/SettingsPage.cpp > CMakeFiles/battle_arena.dir/src/SettingsPage.cpp.i
 
 CMakeFiles/battle_arena.dir/src/SettingsPage.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/battle_arena.dir/src/SettingsPage.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/moael/Programming/battle_Arena/src/SettingsPage.cpp -o CMakeFiles/battle_arena.dir/src/SettingsPage.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/moael/Programming/Battle_Arena/src/SettingsPage.cpp -o CMakeFiles/battle_arena.dir/src/SettingsPage.cpp.s
 
 CMakeFiles/battle_arena.dir/src/LeaderboardPage.cpp.o: CMakeFiles/battle_arena.dir/flags.make
-CMakeFiles/battle_arena.dir/src/LeaderboardPage.cpp.o: /mnt/c/Users/moael/Programming/battle_Arena/src/LeaderboardPage.cpp
+CMakeFiles/battle_arena.dir/src/LeaderboardPage.cpp.o: /mnt/c/Users/moael/Programming/Battle_Arena/src/LeaderboardPage.cpp
 CMakeFiles/battle_arena.dir/src/LeaderboardPage.cpp.o: CMakeFiles/battle_arena.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/moael/Programming/battle_Arena/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/battle_arena.dir/src/LeaderboardPage.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/battle_arena.dir/src/LeaderboardPage.cpp.o -MF CMakeFiles/battle_arena.dir/src/LeaderboardPage.cpp.o.d -o CMakeFiles/battle_arena.dir/src/LeaderboardPage.cpp.o -c /mnt/c/Users/moael/Programming/battle_Arena/src/LeaderboardPage.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/moael/Programming/Battle_Arena/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/battle_arena.dir/src/LeaderboardPage.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/battle_arena.dir/src/LeaderboardPage.cpp.o -MF CMakeFiles/battle_arena.dir/src/LeaderboardPage.cpp.o.d -o CMakeFiles/battle_arena.dir/src/LeaderboardPage.cpp.o -c /mnt/c/Users/moael/Programming/Battle_Arena/src/LeaderboardPage.cpp
 
 CMakeFiles/battle_arena.dir/src/LeaderboardPage.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/battle_arena.dir/src/LeaderboardPage.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/moael/Programming/battle_Arena/src/LeaderboardPage.cpp > CMakeFiles/battle_arena.dir/src/LeaderboardPage.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/moael/Programming/Battle_Arena/src/LeaderboardPage.cpp > CMakeFiles/battle_arena.dir/src/LeaderboardPage.cpp.i
 
 CMakeFiles/battle_arena.dir/src/LeaderboardPage.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/battle_arena.dir/src/LeaderboardPage.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/moael/Programming/battle_Arena/src/LeaderboardPage.cpp -o CMakeFiles/battle_arena.dir/src/LeaderboardPage.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/moael/Programming/Battle_Arena/src/LeaderboardPage.cpp -o CMakeFiles/battle_arena.dir/src/LeaderboardPage.cpp.s
 
 CMakeFiles/battle_arena.dir/src/StatisticsPage.cpp.o: CMakeFiles/battle_arena.dir/flags.make
-CMakeFiles/battle_arena.dir/src/StatisticsPage.cpp.o: /mnt/c/Users/moael/Programming/battle_Arena/src/StatisticsPage.cpp
+CMakeFiles/battle_arena.dir/src/StatisticsPage.cpp.o: /mnt/c/Users/moael/Programming/Battle_Arena/src/StatisticsPage.cpp
 CMakeFiles/battle_arena.dir/src/StatisticsPage.cpp.o: CMakeFiles/battle_arena.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/moael/Programming/battle_Arena/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object CMakeFiles/battle_arena.dir/src/StatisticsPage.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/battle_arena.dir/src/StatisticsPage.cpp.o -MF CMakeFiles/battle_arena.dir/src/StatisticsPage.cpp.o.d -o CMakeFiles/battle_arena.dir/src/StatisticsPage.cpp.o -c /mnt/c/Users/moael/Programming/battle_Arena/src/StatisticsPage.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/moael/Programming/Battle_Arena/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object CMakeFiles/battle_arena.dir/src/StatisticsPage.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/battle_arena.dir/src/StatisticsPage.cpp.o -MF CMakeFiles/battle_arena.dir/src/StatisticsPage.cpp.o.d -o CMakeFiles/battle_arena.dir/src/StatisticsPage.cpp.o -c /mnt/c/Users/moael/Programming/Battle_Arena/src/StatisticsPage.cpp
 
 CMakeFiles/battle_arena.dir/src/StatisticsPage.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/battle_arena.dir/src/StatisticsPage.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/moael/Programming/battle_Arena/src/StatisticsPage.cpp > CMakeFiles/battle_arena.dir/src/StatisticsPage.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/moael/Programming/Battle_Arena/src/StatisticsPage.cpp > CMakeFiles/battle_arena.dir/src/StatisticsPage.cpp.i
 
 CMakeFiles/battle_arena.dir/src/StatisticsPage.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/battle_arena.dir/src/StatisticsPage.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/moael/Programming/battle_Arena/src/StatisticsPage.cpp -o CMakeFiles/battle_arena.dir/src/StatisticsPage.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/moael/Programming/Battle_Arena/src/StatisticsPage.cpp -o CMakeFiles/battle_arena.dir/src/StatisticsPage.cpp.s
 
 CMakeFiles/battle_arena.dir/src/SoundManager.cpp.o: CMakeFiles/battle_arena.dir/flags.make
-CMakeFiles/battle_arena.dir/src/SoundManager.cpp.o: /mnt/c/Users/moael/Programming/battle_Arena/src/SoundManager.cpp
+CMakeFiles/battle_arena.dir/src/SoundManager.cpp.o: /mnt/c/Users/moael/Programming/Battle_Arena/src/SoundManager.cpp
 CMakeFiles/battle_arena.dir/src/SoundManager.cpp.o: CMakeFiles/battle_arena.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/moael/Programming/battle_Arena/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building CXX object CMakeFiles/battle_arena.dir/src/SoundManager.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/battle_arena.dir/src/SoundManager.cpp.o -MF CMakeFiles/battle_arena.dir/src/SoundManager.cpp.o.d -o CMakeFiles/battle_arena.dir/src/SoundManager.cpp.o -c /mnt/c/Users/moael/Programming/battle_Arena/src/SoundManager.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/moael/Programming/Battle_Arena/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building CXX object CMakeFiles/battle_arena.dir/src/SoundManager.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/battle_arena.dir/src/SoundManager.cpp.o -MF CMakeFiles/battle_arena.dir/src/SoundManager.cpp.o.d -o CMakeFiles/battle_arena.dir/src/SoundManager.cpp.o -c /mnt/c/Users/moael/Programming/Battle_Arena/src/SoundManager.cpp
 
 CMakeFiles/battle_arena.dir/src/SoundManager.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/battle_arena.dir/src/SoundManager.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/moael/Programming/battle_Arena/src/SoundManager.cpp > CMakeFiles/battle_arena.dir/src/SoundManager.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/moael/Programming/Battle_Arena/src/SoundManager.cpp > CMakeFiles/battle_arena.dir/src/SoundManager.cpp.i
 
 CMakeFiles/battle_arena.dir/src/SoundManager.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/battle_arena.dir/src/SoundManager.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/moael/Programming/battle_Arena/src/SoundManager.cpp -o CMakeFiles/battle_arena.dir/src/SoundManager.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/moael/Programming/Battle_Arena/src/SoundManager.cpp -o CMakeFiles/battle_arena.dir/src/SoundManager.cpp.s
 
 CMakeFiles/battle_arena.dir/src/MainMenuPage.cpp.o: CMakeFiles/battle_arena.dir/flags.make
-CMakeFiles/battle_arena.dir/src/MainMenuPage.cpp.o: /mnt/c/Users/moael/Programming/battle_Arena/src/MainMenuPage.cpp
+CMakeFiles/battle_arena.dir/src/MainMenuPage.cpp.o: /mnt/c/Users/moael/Programming/Battle_Arena/src/MainMenuPage.cpp
 CMakeFiles/battle_arena.dir/src/MainMenuPage.cpp.o: CMakeFiles/battle_arena.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/moael/Programming/battle_Arena/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building CXX object CMakeFiles/battle_arena.dir/src/MainMenuPage.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/battle_arena.dir/src/MainMenuPage.cpp.o -MF CMakeFiles/battle_arena.dir/src/MainMenuPage.cpp.o.d -o CMakeFiles/battle_arena.dir/src/MainMenuPage.cpp.o -c /mnt/c/Users/moael/Programming/battle_Arena/src/MainMenuPage.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/moael/Programming/Battle_Arena/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building CXX object CMakeFiles/battle_arena.dir/src/MainMenuPage.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/battle_arena.dir/src/MainMenuPage.cpp.o -MF CMakeFiles/battle_arena.dir/src/MainMenuPage.cpp.o.d -o CMakeFiles/battle_arena.dir/src/MainMenuPage.cpp.o -c /mnt/c/Users/moael/Programming/Battle_Arena/src/MainMenuPage.cpp
 
 CMakeFiles/battle_arena.dir/src/MainMenuPage.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/battle_arena.dir/src/MainMenuPage.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/moael/Programming/battle_Arena/src/MainMenuPage.cpp > CMakeFiles/battle_arena.dir/src/MainMenuPage.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/moael/Programming/Battle_Arena/src/MainMenuPage.cpp > CMakeFiles/battle_arena.dir/src/MainMenuPage.cpp.i
 
 CMakeFiles/battle_arena.dir/src/MainMenuPage.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/battle_arena.dir/src/MainMenuPage.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/moael/Programming/battle_Arena/src/MainMenuPage.cpp -o CMakeFiles/battle_arena.dir/src/MainMenuPage.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/moael/Programming/Battle_Arena/src/MainMenuPage.cpp -o CMakeFiles/battle_arena.dir/src/MainMenuPage.cpp.s
 
 CMakeFiles/battle_arena.dir/src/GamePage.cpp.o: CMakeFiles/battle_arena.dir/flags.make
-CMakeFiles/battle_arena.dir/src/GamePage.cpp.o: /mnt/c/Users/moael/Programming/battle_Arena/src/GamePage.cpp
+CMakeFiles/battle_arena.dir/src/GamePage.cpp.o: /mnt/c/Users/moael/Programming/Battle_Arena/src/GamePage.cpp
 CMakeFiles/battle_arena.dir/src/GamePage.cpp.o: CMakeFiles/battle_arena.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/moael/Programming/battle_Arena/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building CXX object CMakeFiles/battle_arena.dir/src/GamePage.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/battle_arena.dir/src/GamePage.cpp.o -MF CMakeFiles/battle_arena.dir/src/GamePage.cpp.o.d -o CMakeFiles/battle_arena.dir/src/GamePage.cpp.o -c /mnt/c/Users/moael/Programming/battle_Arena/src/GamePage.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/moael/Programming/Battle_Arena/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building CXX object CMakeFiles/battle_arena.dir/src/GamePage.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/battle_arena.dir/src/GamePage.cpp.o -MF CMakeFiles/battle_arena.dir/src/GamePage.cpp.o.d -o CMakeFiles/battle_arena.dir/src/GamePage.cpp.o -c /mnt/c/Users/moael/Programming/Battle_Arena/src/GamePage.cpp
 
 CMakeFiles/battle_arena.dir/src/GamePage.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/battle_arena.dir/src/GamePage.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/moael/Programming/battle_Arena/src/GamePage.cpp > CMakeFiles/battle_arena.dir/src/GamePage.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/moael/Programming/Battle_Arena/src/GamePage.cpp > CMakeFiles/battle_arena.dir/src/GamePage.cpp.i
 
 CMakeFiles/battle_arena.dir/src/GamePage.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/battle_arena.dir/src/GamePage.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/moael/Programming/battle_Arena/src/GamePage.cpp -o CMakeFiles/battle_arena.dir/src/GamePage.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/moael/Programming/Battle_Arena/src/GamePage.cpp -o CMakeFiles/battle_arena.dir/src/GamePage.cpp.s
 
 CMakeFiles/battle_arena.dir/src/GameOverPage.cpp.o: CMakeFiles/battle_arena.dir/flags.make
-CMakeFiles/battle_arena.dir/src/GameOverPage.cpp.o: /mnt/c/Users/moael/Programming/battle_Arena/src/GameOverPage.cpp
+CMakeFiles/battle_arena.dir/src/GameOverPage.cpp.o: /mnt/c/Users/moael/Programming/Battle_Arena/src/GameOverPage.cpp
 CMakeFiles/battle_arena.dir/src/GameOverPage.cpp.o: CMakeFiles/battle_arena.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/moael/Programming/battle_Arena/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building CXX object CMakeFiles/battle_arena.dir/src/GameOverPage.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/battle_arena.dir/src/GameOverPage.cpp.o -MF CMakeFiles/battle_arena.dir/src/GameOverPage.cpp.o.d -o CMakeFiles/battle_arena.dir/src/GameOverPage.cpp.o -c /mnt/c/Users/moael/Programming/battle_Arena/src/GameOverPage.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/moael/Programming/Battle_Arena/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building CXX object CMakeFiles/battle_arena.dir/src/GameOverPage.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/battle_arena.dir/src/GameOverPage.cpp.o -MF CMakeFiles/battle_arena.dir/src/GameOverPage.cpp.o.d -o CMakeFiles/battle_arena.dir/src/GameOverPage.cpp.o -c /mnt/c/Users/moael/Programming/Battle_Arena/src/GameOverPage.cpp
 
 CMakeFiles/battle_arena.dir/src/GameOverPage.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/battle_arena.dir/src/GameOverPage.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/moael/Programming/battle_Arena/src/GameOverPage.cpp > CMakeFiles/battle_arena.dir/src/GameOverPage.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/moael/Programming/Battle_Arena/src/GameOverPage.cpp > CMakeFiles/battle_arena.dir/src/GameOverPage.cpp.i
 
 CMakeFiles/battle_arena.dir/src/GameOverPage.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/battle_arena.dir/src/GameOverPage.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/moael/Programming/battle_Arena/src/GameOverPage.cpp -o CMakeFiles/battle_arena.dir/src/GameOverPage.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/moael/Programming/Battle_Arena/src/GameOverPage.cpp -o CMakeFiles/battle_arena.dir/src/GameOverPage.cpp.s
 
 CMakeFiles/battle_arena.dir/src/PausePage.cpp.o: CMakeFiles/battle_arena.dir/flags.make
-CMakeFiles/battle_arena.dir/src/PausePage.cpp.o: /mnt/c/Users/moael/Programming/battle_Arena/src/PausePage.cpp
+CMakeFiles/battle_arena.dir/src/PausePage.cpp.o: /mnt/c/Users/moael/Programming/Battle_Arena/src/PausePage.cpp
 CMakeFiles/battle_arena.dir/src/PausePage.cpp.o: CMakeFiles/battle_arena.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/moael/Programming/battle_Arena/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Building CXX object CMakeFiles/battle_arena.dir/src/PausePage.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/battle_arena.dir/src/PausePage.cpp.o -MF CMakeFiles/battle_arena.dir/src/PausePage.cpp.o.d -o CMakeFiles/battle_arena.dir/src/PausePage.cpp.o -c /mnt/c/Users/moael/Programming/battle_Arena/src/PausePage.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/moael/Programming/Battle_Arena/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Building CXX object CMakeFiles/battle_arena.dir/src/PausePage.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/battle_arena.dir/src/PausePage.cpp.o -MF CMakeFiles/battle_arena.dir/src/PausePage.cpp.o.d -o CMakeFiles/battle_arena.dir/src/PausePage.cpp.o -c /mnt/c/Users/moael/Programming/Battle_Arena/src/PausePage.cpp
 
 CMakeFiles/battle_arena.dir/src/PausePage.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/battle_arena.dir/src/PausePage.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/moael/Programming/battle_Arena/src/PausePage.cpp > CMakeFiles/battle_arena.dir/src/PausePage.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/moael/Programming/Battle_Arena/src/PausePage.cpp > CMakeFiles/battle_arena.dir/src/PausePage.cpp.i
 
 CMakeFiles/battle_arena.dir/src/PausePage.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/battle_arena.dir/src/PausePage.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/moael/Programming/battle_Arena/src/PausePage.cpp -o CMakeFiles/battle_arena.dir/src/PausePage.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/moael/Programming/Battle_Arena/src/PausePage.cpp -o CMakeFiles/battle_arena.dir/src/PausePage.cpp.s
 
 CMakeFiles/battle_arena.dir/src/main.cpp.o: CMakeFiles/battle_arena.dir/flags.make
-CMakeFiles/battle_arena.dir/src/main.cpp.o: /mnt/c/Users/moael/Programming/battle_Arena/src/main.cpp
+CMakeFiles/battle_arena.dir/src/main.cpp.o: /mnt/c/Users/moael/Programming/Battle_Arena/src/main.cpp
 CMakeFiles/battle_arena.dir/src/main.cpp.o: CMakeFiles/battle_arena.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/moael/Programming/battle_Arena/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Building CXX object CMakeFiles/battle_arena.dir/src/main.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/battle_arena.dir/src/main.cpp.o -MF CMakeFiles/battle_arena.dir/src/main.cpp.o.d -o CMakeFiles/battle_arena.dir/src/main.cpp.o -c /mnt/c/Users/moael/Programming/battle_Arena/src/main.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/moael/Programming/Battle_Arena/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Building CXX object CMakeFiles/battle_arena.dir/src/main.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/battle_arena.dir/src/main.cpp.o -MF CMakeFiles/battle_arena.dir/src/main.cpp.o.d -o CMakeFiles/battle_arena.dir/src/main.cpp.o -c /mnt/c/Users/moael/Programming/Battle_Arena/src/main.cpp
 
 CMakeFiles/battle_arena.dir/src/main.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/battle_arena.dir/src/main.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/moael/Programming/battle_Arena/src/main.cpp > CMakeFiles/battle_arena.dir/src/main.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/moael/Programming/Battle_Arena/src/main.cpp > CMakeFiles/battle_arena.dir/src/main.cpp.i
 
 CMakeFiles/battle_arena.dir/src/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/battle_arena.dir/src/main.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/moael/Programming/battle_Arena/src/main.cpp -o CMakeFiles/battle_arena.dir/src/main.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/moael/Programming/Battle_Arena/src/main.cpp -o CMakeFiles/battle_arena.dir/src/main.cpp.s
 
 # Object files for target battle_arena
 battle_arena_OBJECTS = \
@@ -436,12 +436,14 @@ battle_arena: CMakeFiles/battle_arena.dir/src/PausePage.cpp.o
 battle_arena: CMakeFiles/battle_arena.dir/src/main.cpp.o
 battle_arena: CMakeFiles/battle_arena.dir/build.make
 battle_arena: /usr/lib/x86_64-linux-gnu/libQt6Widgets.so.6.4.2
+battle_arena: /usr/lib/x86_64-linux-gnu/libQt6Multimedia.so.6.4.2
 battle_arena: /usr/lib/x86_64-linux-gnu/libQt6Gui.so.6.4.2
-battle_arena: /usr/lib/x86_64-linux-gnu/libQt6Core.so.6.4.2
 battle_arena: /usr/lib/x86_64-linux-gnu/libGLX.so
 battle_arena: /usr/lib/x86_64-linux-gnu/libOpenGL.so
+battle_arena: /usr/lib/x86_64-linux-gnu/libQt6Network.so.6.4.2
+battle_arena: /usr/lib/x86_64-linux-gnu/libQt6Core.so.6.4.2
 battle_arena: CMakeFiles/battle_arena.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/mnt/c/Users/moael/Programming/battle_Arena/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Linking CXX executable battle_arena"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/mnt/c/Users/moael/Programming/Battle_Arena/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Linking CXX executable battle_arena"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/battle_arena.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -453,6 +455,6 @@ CMakeFiles/battle_arena.dir/clean:
 .PHONY : CMakeFiles/battle_arena.dir/clean
 
 CMakeFiles/battle_arena.dir/depend: battle_arena_autogen/timestamp
-	cd /mnt/c/Users/moael/Programming/battle_Arena/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /mnt/c/Users/moael/Programming/battle_Arena /mnt/c/Users/moael/Programming/battle_Arena /mnt/c/Users/moael/Programming/battle_Arena/build /mnt/c/Users/moael/Programming/battle_Arena/build /mnt/c/Users/moael/Programming/battle_Arena/build/CMakeFiles/battle_arena.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /mnt/c/Users/moael/Programming/Battle_Arena/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /mnt/c/Users/moael/Programming/Battle_Arena /mnt/c/Users/moael/Programming/Battle_Arena /mnt/c/Users/moael/Programming/Battle_Arena/build /mnt/c/Users/moael/Programming/Battle_Arena/build /mnt/c/Users/moael/Programming/Battle_Arena/build/CMakeFiles/battle_arena.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/battle_arena.dir/depend
 

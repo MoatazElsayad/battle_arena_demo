@@ -8,7 +8,6 @@
 
 #include <memory>
 #include "../../../include/StatisticsPage.h"
-#include <QtGui/qtextcursor.h>
 #include <QtCore/qmetatype.h>
 #if !defined(Q_MOC_OUTPUT_REVISION)
 #error "The header file 'StatisticsPage.h' doesn't include <QObject>."

@@ -1,7 +1,7 @@
 CMakeFiles/battle_arena.dir/src/BattleWidget.cpp.o: \
- /mnt/c/Users/moael/Programming/battle_Arena/src/BattleWidget.cpp \
+ /mnt/c/Users/moael/Programming/Battle_Arena/src/BattleWidget.cpp \
  /usr/include/stdc-predef.h \
- /mnt/c/Users/moael/Programming/battle_Arena/include/BattleWidget.h \
+ /mnt/c/Users/moael/Programming/Battle_Arena/include/BattleWidget.h \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/QElapsedTimer \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qelapsedtimer.h \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qglobal.h \
@@ -340,16 +340,32 @@ CMakeFiles/battle_arena.dir/src/BattleWidget.cpp.o: \
  /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qsizepolicy.h \
  /usr/include/x86_64-linux-gnu/qt6/QtGui/qcursor.h \
  /usr/include/x86_64-linux-gnu/qt6/QtGui/qbitmap.h \
- /mnt/c/Users/moael/Programming/battle_Arena/include/Enemy.h \
- /mnt/c/Users/moael/Programming/battle_Arena/include/Character.h \
- /mnt/c/Users/moael/Programming/battle_Arena/include/Enums.h \
- /mnt/c/Users/moael/Programming/battle_Arena/include/GameManager.h \
- /mnt/c/Users/moael/Programming/battle_Arena/include/Enemy.h \
- /mnt/c/Users/moael/Programming/battle_Arena/include/Player.h \
- /mnt/c/Users/moael/Programming/battle_Arena/include/Player.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/QVector \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/qvector.h \
+ /mnt/c/Users/moael/Programming/Battle_Arena/build/battle_arena_autogen/include/ui_BattleWidget.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/QVariant \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/qvariant.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtWidgets/QApplication \
+ /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qapplication.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/qcoreapplication.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/qcoreevent.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/qeventloop.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/qnativeinterface.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/qcoreapplication_platform.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtGui/qguiapplication.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtGui/qinputmethod.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/qlocale.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtGui/qguiapplication_platform.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtWidgets/QWidget \
+ /mnt/c/Users/moael/Programming/Battle_Arena/include/Enemy.h \
+ /mnt/c/Users/moael/Programming/Battle_Arena/include/Character.h \
+ /mnt/c/Users/moael/Programming/Battle_Arena/include/Enums.h \
+ /mnt/c/Users/moael/Programming/Battle_Arena/include/GameManager.h \
+ /mnt/c/Users/moael/Programming/Battle_Arena/include/Enemy.h \
+ /mnt/c/Users/moael/Programming/Battle_Arena/include/Player.h \
+ /mnt/c/Users/moael/Programming/Battle_Arena/include/Player.h \
  /usr/include/x86_64-linux-gnu/qt6/QtGui/QKeyEvent \
  /usr/include/x86_64-linux-gnu/qt6/QtGui/qevent.h \
- /usr/include/x86_64-linux-gnu/qt6/QtCore/qcoreevent.h \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qiodevice.h \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qpointer.h \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qurl.h \
@@ -370,7 +386,6 @@ CMakeFiles/battle_arena.dir/src/BattleWidget.cpp.o: \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/QSizeF \
  /usr/include/x86_64-linux-gnu/qt6/QtGui/QTransform \
  /usr/include/x86_64-linux-gnu/qt6/QtGui/qtransform.h \
- /usr/include/x86_64-linux-gnu/qt6/QtCore/qnativeinterface.h \
  /usr/include/x86_64-linux-gnu/qt6/QtGui/QPainter \
  /usr/include/x86_64-linux-gnu/qt6/QtGui/qpainter.h \
  /usr/include/x86_64-linux-gnu/qt6/QtGui/qtextoption.h \

@@ -3,6 +3,9 @@
 
 #include <QMainWindow>
 #include <QStackedWidget>
+#include <QPropertyAnimation>
+#include <QGraphicsOpacityEffect>
+#include "ui_MainWindow.h"
 
 class WelcomePage;
 class LoginPage;
@@ -14,6 +17,7 @@ class StatisticsPage;
 class MainMenuPage;
 class GamePage;
 class GameOverPage;
+class PausePage;
 class GameManager;
 class DatabaseManager;
 
@@ -21,7 +25,7 @@ class MainWindow : public QMainWindow {
     Q_OBJECT
 
 private:
-    QStackedWidget* stack_;
+    Ui::MainWindow* ui;
 
     WelcomePage* welcomePage_;
     LoginPage* loginPage_;
@@ -33,10 +37,13 @@ private:
     MainMenuPage* mainMenu_;
     GamePage* gamePage_;
     GameOverPage* gameOverPage_;
+    PausePage* pausePage_;
 
     GameManager* gameManager_;
     DatabaseManager* databaseManager_;
     QString currentUsername_;
+
+    QPropertyAnimation* pageTransitionAnimation_;
 
 public:
     MainWindow(QWidget* parent = nullptr);
@@ -53,6 +60,8 @@ public slots:
     void showMainMenu();
     void startGame();
     void showGameOver(bool win);
+    void showPause();
+    void resumeGame();
     void handleLogin(const QString& username);
     void handleAccountCreated(const QString& username);
     void handleLogout();
@@ -61,6 +70,7 @@ private:
     void buildUi();
     void refreshProfile();
     QString stateTitle() const;
+    void transitionToPage(int pageIndex);
 };
 
 #endif // MAINWINDOW_H

@@ -2,16 +2,14 @@
 #define SETTINGSPAGE_H
 
 #include <QWidget>
-#include <QSlider>
-#include <QPushButton>
-#include <QLabel>
-#include <QComboBox>
+#include "ui_SettingsPage.h"
 
 class SettingsPage : public QWidget {
     Q_OBJECT
 
 public:
     explicit SettingsPage(QWidget* parent = nullptr);
+    ~SettingsPage();
 
 signals:
     void backClicked();
@@ -26,11 +24,7 @@ private slots:
 private:
     void saveSettings();
 
-    QSlider* musicSlider_;
-    QSlider* sfxSlider_;
-    QComboBox* difficultyCombo_;
-    QLabel* musicValueLabel_;
-    QLabel* sfxValueLabel_;
+    Ui::SettingsPage* ui;
     int musicVolume_;
     int sfxVolume_;
     int difficulty_;

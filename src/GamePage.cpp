@@ -1,31 +1,24 @@
 #include "GamePage.h"
 #include "BattleWidget.h"
 
-GamePage::GamePage(QWidget* parent) : QWidget(parent), battleTitleLabel_(nullptr), battleWidget_(nullptr) {
-    battleTitleLabel_ = new QLabel("Arena Battle");
-    battleTitleLabel_->setStyleSheet("font-size: 22px; font-weight: 700; color: #f8fafc;");
+GamePage::GamePage(QWidget* parent)
+    : QWidget(parent),
+      ui(new Ui::GamePage) {
+    ui->setupUi(this);
+}
 
-    battleWidget_ = new BattleWidget();
-
-    auto* topBar = new QHBoxLayout();
-    topBar->addWidget(battleTitleLabel_);
-    topBar->addStretch();
-
-    auto* layout = new QVBoxLayout(this);
-    layout->setContentsMargins(36, 24, 36, 24);
-    layout->setSpacing(16);
-    layout->addLayout(topBar);
-    layout->addWidget(battleWidget_);
+GamePage::~GamePage() {
+    delete ui;
 }
 
 void GamePage::setTitle(const QString& title) {
-    battleTitleLabel_->setText(title);
+    ui->battleTitleLabel->setText(title);
 }
 
 void GamePage::startBattle() {
-    battleWidget_->startBattle();
+    ui->battleWidget->startBattle();
 }
 
 void GamePage::stopBattle() {
-    battleWidget_->stopBattle();
+    ui->battleWidget->stopBattle();
 }

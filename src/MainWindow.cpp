@@ -10,12 +10,14 @@
 #include "MainMenuPage.h"
 #include "GamePage.h"
 #include "GameOverPage.h"
+#include "PausePage.h"
 #include "GameManager.h"
 #include "DatabaseManager.h"
 #include "Player.h"
 #include "Enums.h"
 #include "SoundManager.h"
-#include <QVBoxLayout>
+#include <QGuiApplication>
+#include <QScreen>
 
 enum PageIndex {
     PAGE_WELCOME = 0,
@@ -27,12 +29,13 @@ enum PageIndex {
     PAGE_STATISTICS = 6,
     PAGE_MAIN_MENU = 7,
     PAGE_GAME = 8,
-    PAGE_GAME_OVER = 9
+    PAGE_GAME_OVER = 9,
+    PAGE_PAUSE = 10
 };
 
 MainWindow::MainWindow(QWidget* parent)
     : QMainWindow(parent),
-      stack_(nullptr),
+      ui(new Ui::MainWindow),
       welcomePage_(nullptr),
       loginPage_(nullptr),
       setupPage_(nullptr),
@@ -45,26 +48,29 @@ MainWindow::MainWindow(QWidget* parent)
       gameOverPage_(nullptr),
       gameManager_(new GameManager()),
       databaseManager_(new DatabaseManager()) {
+    ui->setupUi(this);
     buildUi();
+    
+    resize(1120, 720);
+    
+    QScreen* screen = QGuiApplication::primaryScreen();
+    if (screen) {
+        QRect screenGeometry = screen->availableGeometry();
+        int x = (screenGeometry.width() - 1120) / 2;
+        int y = (screenGeometry.height() - 720) / 2;
+        move(x, y);
+    }
+    
     showWelcome();
 }
 
 MainWindow::~MainWindow() {
     delete databaseManager_;
     delete gameManager_;
+    delete ui;
 }
 
 void MainWindow::buildUi() {
-    setWindowTitle("Battle Arena Demo");
-    resize(1120, 720);
-
-    auto* central = new QWidget(this);
-    auto* rootLayout = new QVBoxLayout(central);
-    rootLayout->setContentsMargins(0, 0, 0, 0);
-    rootLayout->setSpacing(0);
-
-    stack_ = new QStackedWidget(central);
-
     welcomePage_ = new WelcomePage();
     loginPage_ = new LoginPage();
     setupPage_ = new SetupPage();
@@ -75,26 +81,19 @@ void MainWindow::buildUi() {
     mainMenu_ = new MainMenuPage();
     gamePage_ = new GamePage();
     gameOverPage_ = new GameOverPage();
+    pausePage_ = new PausePage();
 
-    stack_->addWidget(welcomePage_);
-    stack_->addWidget(loginPage_);
-    stack_->addWidget(setupPage_);
-    stack_->addWidget(profilePage_);
-    stack_->addWidget(settingsPage_);
-    stack_->addWidget(leaderboardPage_);
-    stack_->addWidget(statisticsPage_);
-    stack_->addWidget(mainMenu_);
-    stack_->addWidget(gamePage_);
-    stack_->addWidget(gameOverPage_);
-
-    rootLayout->addWidget(stack_);
-    setCentralWidget(central);
-
-    setStyleSheet(
-        "QMainWindow { background: #0f172a; }"
-        "QWidget { color: #e2e8f0; font-family: 'Segoe UI'; }"
-        "QPushButton { background: #ea580c; color: white; border: none; border-radius: 10px; padding: 12px 18px; font-size: 15px; font-weight: 600; }"
-        "QPushButton:hover { background: #f97316; }");
+    ui->stackedWidget->addWidget(welcomePage_);
+    ui->stackedWidget->addWidget(loginPage_);
+    ui->stackedWidget->addWidget(setupPage_);
+    ui->stackedWidget->addWidget(profilePage_);
+    ui->stackedWidget->addWidget(settingsPage_);
+    ui->stackedWidget->addWidget(leaderboardPage_);
+    ui->stackedWidget->addWidget(statisticsPage_);
+    ui->stackedWidget->addWidget(mainMenu_);
+    ui->stackedWidget->addWidget(gamePage_);
+    ui->stackedWidget->addWidget(gameOverPage_);
+    ui->stackedWidget->addWidget(pausePage_);
 
     gamePage_->getBattleWidget()->setGameManager(gameManager_);
 
@@ -113,43 +112,46 @@ void MainWindow::buildUi() {
     connect(statisticsPage_, &StatisticsPage::backClicked, this, &MainWindow::showProfile);
     connect(mainMenu_, &MainMenuPage::playClicked, this, &MainWindow::startGame);
     connect(gamePage_->getBattleWidget(), &BattleWidget::backToMenuClicked, this, &MainWindow::showMainMenu);
+    connect(gamePage_->getBattleWidget(), &BattleWidget::pauseRequested, this, &MainWindow::showPause);
     connect(gamePage_->getBattleWidget(), &BattleWidget::battleFinished, this, [this]() {
         showGameOver(gameManager_->getCurrentState() == GameState::VICTORY);
     });
     connect(gameOverPage_, &GameOverPage::backToMenu, this, &MainWindow::showProfile);
+    connect(pausePage_, &PausePage::resumeClicked, this, &MainWindow::resumeGame);
+    connect(pausePage_, &PausePage::menuClicked, this, &MainWindow::showMainMenu);
 
     SoundManager::instance().loadSettings();
 }
 
 void MainWindow::showWelcome() {
-    stack_->setCurrentIndex(PAGE_WELCOME);
+    transitionToPage(PAGE_WELCOME);
 }
 
 void MainWindow::showLogin() {
-    stack_->setCurrentIndex(PAGE_LOGIN);
+    transitionToPage(PAGE_LOGIN);
 }
 
 void MainWindow::showSetup() {
-    stack_->setCurrentIndex(PAGE_SETUP);
+    transitionToPage(PAGE_SETUP);
 }
 
 void MainWindow::showProfile() {
     refreshProfile();
-    stack_->setCurrentIndex(PAGE_PROFILE);
+    transitionToPage(PAGE_PROFILE);
 }
 
 void MainWindow::showSettings() {
-    stack_->setCurrentIndex(PAGE_SETTINGS);
+    transitionToPage(PAGE_SETTINGS);
 }
 
 void MainWindow::showLeaderboard() {
     leaderboardPage_->loadScores();
-    stack_->setCurrentIndex(PAGE_LEADERBOARD);
+    transitionToPage(PAGE_LEADERBOARD);
 }
 
 void MainWindow::showStatistics() {
     statisticsPage_->loadStats();
-    stack_->setCurrentIndex(PAGE_STATISTICS);
+    transitionToPage(PAGE_STATISTICS);
 }
 
 void MainWindow::showMainMenu() {
@@ -157,14 +159,14 @@ void MainWindow::showMainMenu() {
         gamePage_->getBattleWidget()->stopBattle();
     }
     gameManager_->returnToMenu();
-    stack_->setCurrentIndex(PAGE_MAIN_MENU);
+    transitionToPage(PAGE_MAIN_MENU);
 }
 
 void MainWindow::startGame() {
     gameManager_->startGame(currentUsername_.toStdString());
     refreshProfile();
     gamePage_->setTitle(QString("Arena Battle - %1").arg(stateTitle()));
-    stack_->setCurrentIndex(PAGE_GAME);
+    transitionToPage(PAGE_GAME);
     gamePage_->startBattle();
     SoundManager::instance().playBackgroundMusic();
 }
@@ -186,7 +188,63 @@ void MainWindow::showGameOver(bool win) {
     }
 
     gameOverPage_->setResult(win);
-    stack_->setCurrentIndex(PAGE_GAME_OVER);
+    transitionToPage(PAGE_GAME_OVER);
+}
+
+void MainWindow::showPause() {
+    if (gamePage_->getBattleWidget()) {
+        gamePage_->getBattleWidget()->stopBattle();
+    }
+    transitionToPage(PAGE_PAUSE);
+}
+
+void MainWindow::resumeGame() {
+    transitionToPage(PAGE_GAME);
+    gamePage_->startBattle();
+}
+
+void MainWindow::transitionToPage(int pageIndex) {
+    QWidget* currentPage = ui->stackedWidget->currentWidget();
+    QWidget* nextPage = ui->stackedWidget->widget(pageIndex);
+    
+    if (!currentPage || !nextPage) {
+        ui->stackedWidget->setCurrentIndex(pageIndex);
+        return;
+    }
+
+    currentPage->setGraphicsEffect(nullptr);
+    
+    QGraphicsOpacityEffect* fadeEffect = new QGraphicsOpacityEffect(currentPage);
+    currentPage->setGraphicsEffect(fadeEffect);
+    
+    pageTransitionAnimation_ = new QPropertyAnimation(fadeEffect, "opacity");
+    pageTransitionAnimation_->setDuration(200);
+    pageTransitionAnimation_->setStartValue(1.0);
+    pageTransitionAnimation_->setEndValue(0.0);
+    pageTransitionAnimation_->setEasingCurve(QEasingCurve::InOutQuad);
+    
+    connect(pageTransitionAnimation_, &QPropertyAnimation::finished, [this, pageIndex, nextPage, currentPage]() {
+        ui->stackedWidget->setCurrentIndex(pageIndex);
+        
+        QGraphicsOpacityEffect* nextEffect = new QGraphicsOpacityEffect(nextPage);
+        nextEffect->setOpacity(0.0);
+        nextPage->setGraphicsEffect(nextEffect);
+        
+        QPropertyAnimation* fadeIn = new QPropertyAnimation(nextEffect, "opacity");
+        fadeIn->setDuration(200);
+        fadeIn->setStartValue(0.0);
+        fadeIn->setEndValue(1.0);
+        fadeIn->setEasingCurve(QEasingCurve::InOutQuad);
+        
+        connect(fadeIn, &QPropertyAnimation::finished, nextPage, [nextPage]() {
+            nextPage->setGraphicsEffect(nullptr);
+        });
+        
+        fadeIn->start(QPropertyAnimation::DeleteWhenStopped);
+        currentPage->setGraphicsEffect(nullptr);
+    });
+    
+    pageTransitionAnimation_->start(QPropertyAnimation::DeleteWhenStopped);
 }
 
 void MainWindow::handleLogin(const QString& username) {

@@ -1,9 +1,9 @@
 CMakeFiles/battle_arena.dir/src/GameManager.cpp.o: \
- /mnt/c/Users/moael/Programming/battle_Arena/src/GameManager.cpp \
+ /mnt/c/Users/moael/Programming/Battle_Arena/src/GameManager.cpp \
  /usr/include/stdc-predef.h \
- /mnt/c/Users/moael/Programming/battle_Arena/include/GameManager.h \
- /mnt/c/Users/moael/Programming/battle_Arena/include/Enemy.h \
- /mnt/c/Users/moael/Programming/battle_Arena/include/Character.h \
+ /mnt/c/Users/moael/Programming/Battle_Arena/include/GameManager.h \
+ /mnt/c/Users/moael/Programming/Battle_Arena/include/Enemy.h \
+ /mnt/c/Users/moael/Programming/Battle_Arena/include/Character.h \
  /usr/include/c++/13/string /usr/include/c++/13/bits/requires_hosted.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
@@ -118,8 +118,8 @@ CMakeFiles/battle_arena.dir/src/GameManager.cpp.o: \
  /usr/include/c++/13/bits/memory_resource.h /usr/include/c++/13/cstddef \
  /usr/include/c++/13/bits/uses_allocator.h \
  /usr/include/c++/13/bits/uses_allocator_args.h /usr/include/c++/13/tuple \
- /mnt/c/Users/moael/Programming/battle_Arena/include/Enums.h \
- /mnt/c/Users/moael/Programming/battle_Arena/include/Player.h \
+ /mnt/c/Users/moael/Programming/Battle_Arena/include/Enums.h \
+ /mnt/c/Users/moael/Programming/Battle_Arena/include/Player.h \
  /usr/include/c++/13/memory /usr/include/c++/13/bits/stl_tempbuf.h \
  /usr/include/c++/13/bits/stl_uninitialized.h \
  /usr/include/c++/13/bits/stl_raw_storage_iter.h \

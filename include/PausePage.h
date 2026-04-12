@@ -2,25 +2,22 @@
 #define PAUSEPAGE_H
 
 #include <QWidget>
-#include <QLabel>
-#include <QPushButton>
-#include <QVBoxLayout>
+#include "ui_PausePage.h"
 
 class PausePage : public QWidget {
     Q_OBJECT
 
-private:
-    QPushButton* resumeButton_;
-    QPushButton* menuButton_;
-    QPushButton* settingsButton_;
-
 public:
     PausePage(QWidget* parent = nullptr);
+    ~PausePage();
 
 signals:
     void resumeClicked();
     void menuClicked();
     void settingsClicked();
+
+private:
+    Ui::PausePage* ui;
 };
 
 #endif // PAUSEPAGE_H

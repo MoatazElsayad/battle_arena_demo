@@ -2,15 +2,14 @@
 #define LEADERBOARDPAGE_H
 
 #include <QWidget>
-#include <QPushButton>
-#include <QTableWidget>
-#include <QLabel>
+#include "ui_LeaderboardPage.h"
 
 class LeaderboardPage : public QWidget {
     Q_OBJECT
 
 public:
     explicit LeaderboardPage(QWidget* parent = nullptr);
+    ~LeaderboardPage();
 
     void loadScores();
 
@@ -21,7 +20,7 @@ private slots:
     void onBackClicked();
 
 private:
-    QTableWidget* table_;
+    Ui::LeaderboardPage* ui;
 };
 
 #endif // LEADERBOARDPAGE_H

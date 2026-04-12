@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+  <widget class="QMainWindow" name="MainWindow">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1120</width>
+     <height>720</height>
+    </rect>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>1120</width>
+     <height>720</height>
+    </size>
+   </property>
+   <property name="maximumSize">
+    <size>
+     <width>1120</width>
+     <height>720</height>
+    </size>
+   </property>
+   <property name="windowFlags">
+    <set>Qt::Window | Qt::WindowTitleHint | Qt::WindowCloseButtonHint</set>
+   </property>
+   <property name="windowTitle">
+    <string>Battle Arena</string>
+   </property>
+  <property name="styleSheet">
+   <string notr="true">QMainWindow { background: #0f172a; } 
+QWidget { color: #e2e8f0; font-family: 'Segoe UI'; } 
+QPushButton { background: #ea580c; color: white; border: none; border-radius: 8px; padding: 12px 18px; font-size: 15px; font-weight: 600; } 
+QPushButton:hover { background: #f97316; } 
+QPushButton:pressed { background: #c2410c; transform: scale(0.98); } 
+QPushButton:disabled { background: #475569; color: #94a3b8; } 
+QLineEdit { background: #1e293b; color: #e2e8f0; border: 1px solid #334155; border-radius: 8px; padding: 10px; font-size: 14px; } 
+QLineEdit:focus { border: 1px solid #ea580c; } 
+QComboBox { background: #1e293b; color: #e2e8f0; border: 1px solid #334155; border-radius: 8px; padding: 8px; } 
+QComboBox:focus { border: 1px solid #ea580c; } 
+QComboBox::drop-down { border: none; } 
+QComboBox::down-arrow { image: none; border-left: 5px solid transparent; border-right: 5px solid transparent; border-top: 5px solid #64748b; margin-right: 8px; } 
+QLabel { color: #e2e8f0; } 
+QTableWidget { background: #1e293b; color: #e2e8f0; border: none; gridline-color: #334155; } 
+QTableWidget::item { padding: 8px; } 
+QTableWidget::item:selected { background: #334155; } 
+QHeaderView::section { background: #0f172a; color: #94a3b8; padding: 8px; border: none; font-weight: bold; } 
+QSlider::groove:horizontal { background: #1e293b; height: 8px; border-radius: 4px; } 
+QSlider::handle:horizontal { background: #ea580c; width: 20px; margin: -6px 0; border-radius: 10px; } 
+QSlider::add-page:horizontal { background: #334155; border-radius: 4px; } 
+QSlider::sub-page:horizontal { background: #ea580c; border-radius: 4px; }</string>
+  </property>
+  <widget class="QStackedWidget" name="stackedWidget">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1120</width>
+     <height>720</height>
+    </rect>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

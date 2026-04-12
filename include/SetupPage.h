@@ -2,15 +2,14 @@
 #define SETUPPAGE_H
 
 #include <QWidget>
-#include <QLineEdit>
-#include <QPushButton>
-#include <QComboBox>
+#include "ui_SetupPage.h"
 
 class SetupPage : public QWidget {
     Q_OBJECT
 
 public:
     explicit SetupPage(QWidget* parent = nullptr);
+    ~SetupPage();
 
 signals:
     void accountCreated(const QString& username);
@@ -21,10 +20,7 @@ private slots:
     void onBackClicked();
 
 private:
-    QLineEdit* usernameEdit_;
-    QLineEdit* passwordEdit_;
-    QLineEdit* confirmPasswordEdit_;
-    QComboBox* difficultyCombo_;
+    Ui::SetupPage* ui;
 };
 
 #endif // SETUPPAGE_H

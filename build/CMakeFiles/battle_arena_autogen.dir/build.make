@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /mnt/c/Users/moael/Programming/battle_Arena
+CMAKE_SOURCE_DIR = /mnt/c/Users/moael/Programming/Battle_Arena
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /mnt/c/Users/moael/Programming/battle_Arena/build
+CMAKE_BINARY_DIR = /mnt/c/Users/moael/Programming/Battle_Arena/build
 
 # Utility rule file for battle_arena_autogen.
 
@@ -71,9 +71,9 @@ CMakeFiles/battle_arena_autogen: battle_arena_autogen/timestamp
 battle_arena_autogen/timestamp: /usr/lib/qt6/libexec/moc
 battle_arena_autogen/timestamp: /usr/lib/qt6/libexec/uic
 battle_arena_autogen/timestamp: CMakeFiles/battle_arena_autogen.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/mnt/c/Users/moael/Programming/battle_Arena/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC and UIC for target battle_arena"
-	/usr/bin/cmake -E cmake_autogen /mnt/c/Users/moael/Programming/battle_Arena/build/CMakeFiles/battle_arena_autogen.dir/AutogenInfo.json ""
-	/usr/bin/cmake -E touch /mnt/c/Users/moael/Programming/battle_Arena/build/battle_arena_autogen/timestamp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/mnt/c/Users/moael/Programming/Battle_Arena/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC and UIC for target battle_arena"
+	/usr/bin/cmake -E cmake_autogen /mnt/c/Users/moael/Programming/Battle_Arena/build/CMakeFiles/battle_arena_autogen.dir/AutogenInfo.json ""
+	/usr/bin/cmake -E touch /mnt/c/Users/moael/Programming/Battle_Arena/build/battle_arena_autogen/timestamp
 
 battle_arena_autogen: CMakeFiles/battle_arena_autogen
 battle_arena_autogen: battle_arena_autogen/timestamp
@@ -89,6 +89,6 @@ CMakeFiles/battle_arena_autogen.dir/clean:
 .PHONY : CMakeFiles/battle_arena_autogen.dir/clean
 
 CMakeFiles/battle_arena_autogen.dir/depend:
-	cd /mnt/c/Users/moael/Programming/battle_Arena/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /mnt/c/Users/moael/Programming/battle_Arena /mnt/c/Users/moael/Programming/battle_Arena /mnt/c/Users/moael/Programming/battle_Arena/build /mnt/c/Users/moael/Programming/battle_Arena/build /mnt/c/Users/moael/Programming/battle_Arena/build/CMakeFiles/battle_arena_autogen.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /mnt/c/Users/moael/Programming/Battle_Arena/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /mnt/c/Users/moael/Programming/Battle_Arena /mnt/c/Users/moael/Programming/Battle_Arena /mnt/c/Users/moael/Programming/Battle_Arena/build /mnt/c/Users/moael/Programming/Battle_Arena/build /mnt/c/Users/moael/Programming/Battle_Arena/build/CMakeFiles/battle_arena_autogen.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/battle_arena_autogen.dir/depend
 

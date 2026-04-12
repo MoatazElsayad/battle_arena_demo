@@ -2,14 +2,14 @@
 #define PROFILEPAGE_H
 
 #include <QWidget>
-#include <QPushButton>
-#include <QLabel>
+#include "ui_ProfilePage.h"
 
 class ProfilePage : public QWidget {
     Q_OBJECT
 
 public:
     explicit ProfilePage(QWidget* parent = nullptr);
+    ~ProfilePage();
 
     void setUserInfo(const QString& username, int level, int wins, int losses);
 
@@ -28,11 +28,7 @@ private slots:
     void onLogoutClicked();
 
 private:
-    QLabel* usernameLabel_;
-    QLabel* levelLabel_;
-    QLabel* winsLabel_;
-    QLabel* lossesLabel_;
-    QLabel* winRateLabel_;
+    Ui::ProfilePage* ui;
 };
 
 #endif // PROFILEPAGE_H

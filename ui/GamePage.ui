@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>GamePage</class>
+ <widget class="QWidget" name="GamePage">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">background: #0f172a;</string>
+  </property>
+  <widget class="BattleWidget" name="battleWidget">
+   <property name="geometry">
+    <rect>
+     <x>36</x>
+     <y>64</y>
+     <width>728</width>
+     <height>536</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QLabel" name="battleTitleLabel">
+   <property name="geometry">
+    <rect>
+     <x>36</x>
+     <y>24</y>
+     <width>150</width>
+     <height>30</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">font-size: 22px; font-weight: 700; color: #f8fafc;</string>
+   </property>
+   <property name="text">
+    <string>Arena Battle</string>
+   </property>
+  </widget>
+ </widget>
+ <customwidgets>
+  <customwidget>
+   <class>BattleWidget</class>
+   <extends>QWidget</extends>
+   <header>BattleWidget.h</header>
+  </customwidget>
+ </customwidgets>
+ <resources/>
+ <connections/>
+</ui>

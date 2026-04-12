@@ -8,7 +8,6 @@
 
 #include <memory>
 #include "../../../include/SettingsPage.h"
-#include <QtGui/qtextcursor.h>
 #include <QtCore/qmetatype.h>
 #if !defined(Q_MOC_OUTPUT_REVISION)
 #error "The header file 'SettingsPage.h' doesn't include <QObject>."
